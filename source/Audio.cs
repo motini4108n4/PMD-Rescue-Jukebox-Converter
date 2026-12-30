@@ -210,7 +210,8 @@ public static class Audio
         var pythonDir=Path.Combine(AppContext.BaseDirectory,"backend","mgba","python");
         var exe=Path.Combine(pythonDir,"python.exe");
         var helper=Path.Combine(pythonDir,"rescue_tags.py");
-        await Run(exe,["-B",helper,"write",Path.GetFullPath(path),title,c.Album,c.Artist,c.Genre,number.ToString(System.Globalization.CultureInfo.InvariantCulture),c.Cover,c.ComposerFor(game??c.LastGame)],ct,pythonDir);
+        string releaseYear=(game??c.LastGame) switch {"Red" or "Blue"=>"2005","DX"=>"2020",_=>""};
+        await Run(exe,["-B",helper,"write",Path.GetFullPath(path),title,c.Album,c.Artist,c.Genre,number.ToString(System.Globalization.CultureInfo.InvariantCulture),c.Cover,c.ComposerFor(game??c.LastGame),releaseYear],ct,pythonDir);
     }
     public static string SafeName(string s)
     {

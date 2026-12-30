@@ -1,4 +1,4 @@
-# PMD Rescue Jukebox Converter v1.1
+# PMD Rescue Jukebox Converter v1.1.1
 
 A Windows application for extracting music from your own Pokémon Mystery Dungeon: Red Rescue Team, Blue Rescue Team and Rescue Team DX data and converting it to tagged audio files.
 
@@ -22,7 +22,7 @@ A Windows application for extracting music from your own Pokémon Mystery Dungeo
 - Sample rate, channels, bit depth, FLAC compression level and MP3 bitrate
 - Common and per-track loop counts and target duration
 - Fade-out and parallel conversion for Red and Blue. DX runs sequentially.
-- Title, artist, album, genre, composer and track number tags
+- Title, artist, album, genre, composer, track number and year tags (original Japanese release year: Red/Blue 2005, DX 2020)
 - The initial genre is Soundtrack in all interface languages. Composer presets follow the music staff credits of the selected game; Japanese, English, custom or no composer can be selected.
 - Track names can be edited in your saved settings, and selected tracks can be previewed.
 - Optional embedding of cover art that you have the right to use
@@ -64,6 +64,6 @@ The application's original code is GPL-3.0-or-later. Third-party software and ma
 Game names, logos, music and images belong to their respective rights holders. This is an unofficial fan-made tool.
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1.1 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1.1)
 
 

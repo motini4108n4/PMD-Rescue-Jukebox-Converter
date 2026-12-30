@@ -1,0 +1,116 @@
+{
+  "version": "1.1.1",
+  "scope": "One real user-owned track each from Red, Blue and DX, four formats. Compared against exact reviewed v1.1 runtime. No user input paths, user data or resulting audio included.",
+  "cases": [
+    {
+      "game": "Red",
+      "format": "WAV",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=c19d5a5e77f4c207b15cba136958e197eff9d9ded1fa41d8d5d44dbef3d4cb36",
+      "encoded_audio_hash": "SHA256=9634633d0a77897fa2c75ef4770d5869191ee555a3c9e1abebd5c683078a78b7",
+      "filename_equal": true
+    },
+    {
+      "game": "Red",
+      "format": "FLAC",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=c19d5a5e77f4c207b15cba136958e197eff9d9ded1fa41d8d5d44dbef3d4cb36",
+      "encoded_audio_hash": "SHA256=a956aed53a0865b99fa13a3401be2137b986dfab308dde5ca2865786bcb462f4",
+      "filename_equal": true
+    },
+    {
+      "game": "Red",
+      "format": "MP3",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=b0c693c97867fc172c11f41a8133a5acdd1efe1a68ee71ecbee3eb99b8cc1717",
+      "encoded_audio_hash": "SHA256=9d5463944db07e234fb503475d232a282eaecbdfa7ff97143b6197e4d8a1fa6b",
+      "filename_equal": true
+    },
+    {
+      "game": "Red",
+      "format": "ALAC",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=c19d5a5e77f4c207b15cba136958e197eff9d9ded1fa41d8d5d44dbef3d4cb36",
+      "encoded_audio_hash": "SHA256=f4e0dfbec3a1cec9a4dc861acf50c5d6c7c81e308c4c07cba9c130a9f5503d01",
+      "filename_equal": true
+    },
+    {
+      "game": "Blue",
+      "format": "WAV",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=1925ff09a2e1b66e9963043c93addc338e541ade4c9fff14bb487d9ce431794b",
+      "encoded_audio_hash": "SHA256=e584fa08eb6d4e6b3a0196aa23fc692331d2014b67b1f359bc5dcb622bcb1acd",
+      "filename_equal": true
+    },
+    {
+      "game": "Blue",
+      "format": "FLAC",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=1925ff09a2e1b66e9963043c93addc338e541ade4c9fff14bb487d9ce431794b",
+      "encoded_audio_hash": "SHA256=456aa217907b5bcfac60dbf730044a291680406ff5a83fb31c806933e8e06cd5",
+      "filename_equal": true
+    },
+    {
+      "game": "Blue",
+      "format": "MP3",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=d8908cfa0444c741531ab18844d21136ff84748eef502b1a5828fb4f86012ded",
+      "encoded_audio_hash": "SHA256=158aa03e204035d20d95cc8030a240167e08fb7578687feb62a1d35fbc65e461",
+      "filename_equal": true
+    },
+    {
+      "game": "Blue",
+      "format": "ALAC",
+      "year": "2005",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=1925ff09a2e1b66e9963043c93addc338e541ade4c9fff14bb487d9ce431794b",
+      "encoded_audio_hash": "SHA256=e1ff5d3c3172878578cdb53dc9328d8a4b4b4acb603bf1e145cd12135bb9e5b2",
+      "filename_equal": true
+    },
+    {
+      "game": "DX",
+      "format": "WAV",
+      "year": "2020",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=28890bd2bd15adc2d560765d30b35b5ab261f351079f8f83ee6e3cafee2da041",
+      "encoded_audio_hash": "SHA256=6a84354269f0a83f00deb068f5c2253d18aac94b15e3957c54056f61fdd3dba2",
+      "filename_equal": true
+    },
+    {
+      "game": "DX",
+      "format": "FLAC",
+      "year": "2020",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=28890bd2bd15adc2d560765d30b35b5ab261f351079f8f83ee6e3cafee2da041",
+      "encoded_audio_hash": "SHA256=790b9f6557bb899e5cc0776be0b6783f795c4c7faa346d8251abd686445befd4",
+      "filename_equal": true
+    },
+    {
+      "game": "DX",
+      "format": "MP3",
+      "year": "2020",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=60a3acf67b1cb0b9f4e968777aae9a863e4c086f9f0efe0c3f33bb7f49b4d119",
+      "encoded_audio_hash": "SHA256=41cd90a2c263c1dd7499b78a125f671fa7cdaaccfdd89923c9655879d9726e21",
+      "filename_equal": true
+    },
+    {
+      "game": "DX",
+      "format": "ALAC",
+      "year": "2020",
+      "others_equal": true,
+      "decoded_pcm_sha256": "SHA256=28890bd2bd15adc2d560765d30b35b5ab261f351079f8f83ee6e3cafee2da041",
+      "encoded_audio_hash": "SHA256=b25465e4c9c88f5811371e1af41089dc706930c6cc0e1b8bcb36792a286b9600",
+      "filename_equal": true
+    }
+  ],
+  "synthetic_cases": 60,
+  "pass": true
+}

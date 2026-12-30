@@ -107,8 +107,9 @@ static class FinalValidation
             string py=Path.Combine(AppContext.BaseDirectory,"backend","mgba","python","python.exe");
             string helper=Path.Combine(AppContext.BaseDirectory,"backend","mgba","python","rescue_tags.py");
             Require(c.ComposerFor(game)==expected,"composer preset "+game+" "+mode);
-            await Audio.Run(py,["-B",helper,"verify",file,t.Title,c.Album,c.Artist,c.Genre,t.TrackNo.ToString(),"",expected],CancellationToken.None);
-            composerCases.Add(new{game,mode,format=fmt,expected,passed=true});
+            string year=game=="DX"?"2020":"2005";
+            await Audio.Run(py,["-B",helper,"verify",file,t.Title,c.Album,c.Artist,c.Genre,t.TrackNo.ToString(),"",expected,year],CancellationToken.None);
+            composerCases.Add(new{game,mode,format=fmt,expected,year,passed=true});
         }
         File.WriteAllText(Path.Combine(dir,"composer-cases.json"),JsonSerializer.Serialize(composerCases,new JsonSerializerOptions{WriteIndented=true}));
         var languageResults=new List<object>();

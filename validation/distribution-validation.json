@@ -6,12 +6,26 @@
   "manual_gui_all_languages": false,
   "clean_machine_verified": false,
   "input_audio_included": false,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "actual_game_4format_cases": 12,
   "actual_game_PCM_and_tags_equal_to_previous_candidate": 12,
   "metadata_languages_game_cases": 27,
   "real_game_switches": 15,
   "public_tsv_columns": 10,
   "public_tsv_rows": 59,
-  "title_override_persistence": true
+  "title_override_persistence": true,
+  "prior_release": "1.1.0",
+  "current_year_patch": {
+    "actual_game_cases": 12,
+    "actual_outputs_compared": 24,
+    "year_tags_passed": 12,
+    "other_tags_equal": 12,
+    "decoded_pcm_sha_equal": 12,
+    "encoded_audio_sha_equal": 12,
+    "composer_mode_format_cases": 60,
+    "year_and_metadata_cases_passed": 60,
+    "full_regression_passed": true,
+    "previous_ui_table_layout_preserved": true,
+    "input_audio_included": false
+  }
 }

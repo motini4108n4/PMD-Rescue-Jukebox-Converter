@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
     <AssemblyName>PMD_Rescue_Jukebox_Converter</AssemblyName>
     <RootNamespace>RedBlue</RootNamespace>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Deterministic>true</Deterministic>
     <PathMap>$(MSBuildProjectDirectory)=/_/source</PathMap>
     <DefaultItemExcludes>$(DefaultItemExcludes);vendor\**;backend\**</DefaultItemExcludes>

@@ -1,4 +1,4 @@
-# PMD Rescue Jukebox Converter v1.1
+# PMD Rescue Jukebox Converter v1.1.1
 
 『ポケモン不思議のダンジョン 赤の救助隊／青の救助隊／救助隊DX』のゲームデータから楽曲を抽出し、曲名やタグを付けて一般的な音声形式に変換するWindows向けアプリです。
 
@@ -25,7 +25,7 @@
 - 赤は mGBA の録音と DC 5 Hz 除去、SOXR を使用します。確認済みの日本版 B24J_00 に対応します。青は VG Music Studio、DX は展開済み音声を使用します。
 - 手動の共通ループ回数・曲別ループ回数、目標再生時間などのループ設定
 - フェードアウト、赤・青の救助隊の並列変換（DXは順次変換）
-- タイトル、アーティスト、アルバム、ジャンル、作曲者、トラック番号のタグ
+- タイトル、アーティスト、アルバム、ジャンル、作曲者、トラック番号、年のタグ（日本初発売年：赤・青は2005年、DXは2020年）
 - ジャンルの初期値は全言語で Soundtrack です。作曲者は作品ごとの音楽担当名を使用し、日本語・英語・カスタム・なしを選択できます。
 - 曲名の変更と選択曲の試聴に対応しています。
 - 使用する権利のある画像を使ったカバーアートの埋め込み
@@ -66,4 +66,4 @@ GUIは日本語、英語、韓国語、簡体字中国語、繁体字中国語�
 
 ゲームの名称・ロゴ・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1.1 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1.1)

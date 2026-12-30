@@ -62,7 +62,7 @@ public class MainForm : Form
         if(string.IsNullOrWhiteSpace(cfg.Output))cfg.Output=AppContext.BaseDirectory;
         if(string.IsNullOrEmpty(cfg.Album))cfg.Album=AlbumPreset("Red");
         if(string.IsNullOrEmpty(cfg.Artist))cfg.Artist="Spike Chunsoft";
-        Text="PMD Rescue Jukebox Converter v1.1"; Width=1180;Height=1000;MinimumSize=new Size(980,820);BackColor=Color.WhiteSmoke;
+        Text="PMD Rescue Jukebox Converter v1.1.1"; Width=1180;Height=1000;MinimumSize=new Size(980,820);BackColor=Color.WhiteSmoke;
         wiki=WikiReference.Load(Resource(@"data\wiki_annotations.json"));
         StartPosition=FormStartPosition.CenterScreen; Font=new Font("Segoe UI",10);
         try
@@ -127,7 +127,7 @@ public class MainForm : Form
             if(h==0)root.RowStyles.Add(new RowStyle(SizeType.Percent,100));else AddRow(root,h);
         var header=Grid();AddRow(header,36);
         header.RowStyles.Add(new RowStyle(SizeType.Percent,100));
-        header.Controls.Add(new Label {Text="PMD Rescue Jukebox Converter v1.1",Font=new Font("Segoe UI",17,FontStyle.Bold),AutoSize=true,Margin=new Padding(0,0,18,0)},0,0);
+        header.Controls.Add(new Label {Text="PMD Rescue Jukebox Converter v1.1.1",Font=new Font("Segoe UI",17,FontStyle.Bold),AutoSize=true,Margin=new Padding(0,0,18,0)},0,0);
         var head=new FlowLayoutPanel {Dock=DockStyle.Fill,WrapContents=false,Padding=new Padding(0,2,0,0),AutoScroll=true};
         header.Controls.Add(head,0,1);
         head.Controls.Add(Label(T("selectGame")));
