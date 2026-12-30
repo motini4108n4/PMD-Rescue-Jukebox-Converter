@@ -1,0 +1,30 @@
+[
+  {
+    "file": "tools\\ffmpeg.exe",
+    "bytes": 2660864,
+    "paths_redacted": 106,
+    "original_sha256": "2c687f8ecbbc733737d70eb3b1e33f8f3b9cc0b82a96f9c15350c2483827e492",
+    "sha256": "5e9be61f234d0a8caf7b4de27a3f3bc1d96ba6e9cf9f02cf21966677b0f682b6"
+  },
+  {
+    "file": "tools\\ffprobe.exe",
+    "bytes": 2429952,
+    "paths_redacted": 97,
+    "original_sha256": "ff4b1ac38d38b13e8f4a15f9baae1b41934b2b47ff1f5f8e4b6170977b452180",
+    "sha256": "9847af35622eb6d59d8b9700fa045756ede83d222708397fc1b01acfd0745762"
+  },
+  {
+    "file": "tools\\libmp3lame-0.dll",
+    "bytes": 399678,
+    "paths_redacted": 16,
+    "original_sha256": "21b3c816ed0212473438a65313a5aa90d4cf99fb5764e54c95e783be4e2ee254",
+    "sha256": "57d99795fd24019db5fc73e2f63b4e3642fe1404d30dccaad21395dce3523a90"
+  },
+  {
+    "file": "PMD_Rescue_Jukebox_Converter.dll",
+    "bytes": 216576,
+    "paths_redacted": 0,
+    "method": "Deterministic .NET build with source PathMap; no developer source paths detected",
+    "sha256": "97ea684cbff842a4ed2484dda0cfa6fd6a930268f1a5937ae1f5099bd1c2aefe"
+  }
+]

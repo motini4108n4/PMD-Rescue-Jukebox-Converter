@@ -1,0 +1,15 @@
+{
+  "base_runtime_sha256": "7c5d64b4486f3d1e794aea2c4333713090d2b30e5401ecba902125c664d8d05d",
+  "base_source_sha256": "0fa18580f8f6231bb4326cf33b86be954dbae71e79dfd63a30c32d4b5cb22f68",
+  "prior_red_59_track_csv_sha256": "b04003f0ad0f1df84886667d327a09095a5ae78177b967fe2860eb8dceb570f7",
+  "red_production_overlay_manifest_sha256": "a0caef987ba6b56dce32f0050e680aa4964c988601003f2fe0448dd592e48745",
+  "red_core_sha256": "ecc44c23fc24c4eafb6d44c6f41da6264ff65afad8b919c14c269257277761c8",
+  "manual_gui_verified": false,
+  "clean_machine_verified": false,
+  "audio_included": false,
+  "prior_application_exe_sha256": "32f68f6f537b1793a13048ade6b5c92d1359e18678000b8c32896270ecd292b9",
+  "application_exe_sha256": "4011c44cc504304d0b97633054e41508a36a4c3084e0287e9ca7ad3bb6dc2204",
+  "application_dll_sha256": "97ea684cbff842a4ed2484dda0cfa6fd6a930268f1a5937ae1f5099bd1c2aefe",
+  "version": "1.1.0",
+  "path_map_enabled": true
+}

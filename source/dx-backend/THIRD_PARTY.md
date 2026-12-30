@@ -1,0 +1,4 @@
+# DX backend: frozen runtime
+This source is the validated Mutagen-based CLI. Build via the fixed Python 3.13.17 environment and requirements-lock.txt, using PyInstaller 6.22.3 build.spec. Use the CLI binary only in the integrated application's dx subtree.
+Do not add tag-cli, or the previous codec DLL bundle. The root tools/FFmpeg provides encoding; dx/tools/vgmstream contains only the dedicated r2168 static Vorbis build with Xiph libogg 1.3.5 and libvorbis 1.3.7. DX is validated for FSB5 Vorbis in local user-supplied Rescue Team DX RomFS (97 scan clips, 87 adopted catalog). Arbitrary non-Vorbis FSB compatibility is not guaranteed.
+After freezing, apply stage_system_runtime.ps1 to a new copy; Windows 10/11 x64 and Visual C++ v14 x64 runtime are prerequisites. See the integrated source dependency archives, manifest and license notices. PyInstaller bootloader exception does not alter Mutagen's independent GPL terms.

@@ -1,0 +1,17 @@
+{
+  "gate_checks": 21,
+  "passed": true,
+  "prior_metadata_cases": 60,
+  "audio_pcm_tag_equal_cases": 12,
+  "manual_gui_all_languages": false,
+  "clean_machine_verified": false,
+  "input_audio_included": false,
+  "version": "1.1.0",
+  "actual_game_4format_cases": 12,
+  "actual_game_PCM_and_tags_equal_to_previous_candidate": 12,
+  "metadata_languages_game_cases": 27,
+  "real_game_switches": 15,
+  "public_tsv_columns": 10,
+  "public_tsv_rows": 59,
+  "title_override_persistence": true
+}

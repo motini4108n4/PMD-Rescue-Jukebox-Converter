@@ -1,0 +1,218 @@
+texture2ddecoder-1.0.6/src/Texture2DDecoder/crunch/crn_decomp.h
+// File: crn_decomp.h - Fast CRN->DXTc texture transcoder header file library
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. All rights reserved.
+// See Copyright Notice and license at the end of this file.
+//
+// This single header file contains *all* of the code necessary to unpack .CRN files to raw DXTn bits.
+// It does NOT depend on the crn compression library.
+//
+// Note: This is a single file, stand-alone C++ library which is controlled by the use of two macros:
+//   If CRND_INCLUDE_CRND_H is NOT defined, the header is included.
+//   If CRND_HEADER_FILE_ONLY is NOT defined, the implementation is included.
+//
+// Important: If compiling with gcc, be sure strict aliasing is disabled: -fno-strict-aliasing
+
+  //------------------------------------------------------------------------------
+  //
+  // crunch/crnlib uses a modified ZLIB license. Specifically, it's the same as zlib except that 
+  // public credits for using the library are *required*.
+  // 
+  // Copyright (c) 2010-2016 Richard Geldreich, Jr. All rights reserved.
+  //
+  // This software is provided 'as-is', without any express or implied
+  // warranty.  In no event will the authors be held liable for any damages
+  // arising from the use of this software.
+  // 
+  // Permission is granted to anyone to use this software for any purpose,
+  // including commercial applications, and to alter it and redistribute it
+  // freely, subject to the following restrictions:
+  // 
+  // 1. The origin of this software must not be misrepresented; you must not
+  // claim that you wrote the original software. 
+  // 
+  // 2. If you use this software in a product, this acknowledgment in the product 
+  // documentation or credits is required:
+  // 
+  // "Crunch Library Copyright (c) 2010-2016 Richard Geldreich, Jr."
+  // 
+  // 3. Altered source versions must be plainly marked as such, and must not be
+  // misrepresented as being the original software.
+  // 
+  // 4. This notice may not be removed or altered from any source distribution.
+  //
+  //------------------------------------------------------------------------------
+
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/crunch/crnlib.h
+// File: crnlib.h - Advanced DXTn texture compression library.
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. All rights reserved.
+// See copyright notice and license at the end of this file.
+//
+// This header file contains the public crnlib declarations for DXTn,
+// clustered DXTn, and CRN compression/decompression.
+//
+// Note: This library does NOT need to be linked into your game executable if
+// all you want to do is transcode .CRN files to raw DXTn bits at run-time.
+// The crn_decomp.h header file library contains all the code necessary for
+// decompression.
+//
+// Important: If compiling with gcc, be sure strict aliasing is disabled: -fno-strict-aliasing
+
+//------------------------------------------------------------------------------
+//
+// crunch/crnlib uses a modified ZLIB license. Specifically, it's the same as zlib except that 
+// public credits for using the library are *required*.
+// 
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. All rights reserved.
+//
+// This software is provided 'as-is', without any express or implied
+// warranty.  In no event will the authors be held liable for any damages
+// arising from the use of this software.
+// 
+// Permission is granted to anyone to use this software for any purpose,
+// including commercial applications, and to alter it and redistribute it
+// freely, subject to the following restrictions:
+// 
+// 1. The origin of this software must not be misrepresented; you must not
+// claim that you wrote the original software. 
+// 
+// 2. If you use this software in a product, this acknowledgment in the product 
+// documentation or credits is required:
+// 
+// "Crunch Library Copyright (c) 2010-2016 Richard Geldreich, Jr."
+// 
+// 3. Altered source versions must be plainly marked as such, and must not be
+// misrepresented as being the original software.
+// 
+// 4. This notice may not be removed or altered from any source distribution.
+//
+//------------------------------------------------------------------------------
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/endianness.h
+/*
+ *
+ * License Information
+ *
+ * endianness.h is derived from https://gist.github.com/jtbr/7a43e6281e6cca353b33ee501421860c
+ * The file is licensed under the MIT License shown below.
+ *
+ *
+ * The MIT License (MIT)
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+ * documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+ * rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+ * Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+ * WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+ * COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+ * OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ *
+ */
+
+
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/fp16/fp16.h
+
+
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/fp16.h
+
+ * rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+ * Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+ * WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+ * COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+ * OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ *
+ */
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/unitycrunch/crn_decomp.h
+// File: crn_decomp.h - Fast CRN->DXTc texture transcoder header file library
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+// See Copyright Notice and license at the end of this file.
+//
+// This single header file contains *all* of the code necessary to unpack .CRN files to raw DXTn bits.
+// It does NOT depend on the crn compression library.
+//
+// Note: This is a single file, stand-alone C++ library which is controlled by the use of the following macro:
+//   If CRND_INCLUDE_CRND_H is NOT defined, the header is included.
+//
+// Important: If compiling with gcc, be sure strict aliasing is disabled: -fno-strict-aliasing
+
+//------------------------------------------------------------------------------
+//
+// crn_decomp.h uses the ZLIB license:
+// http://opensource.org/licenses/Zlib
+//
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+//
+// This software is provided 'as-is', without any express or implied
+// warranty.  In no event will the authors be held liable for any damages
+// arising from the use of this software.
+//
+// Permission is granted to anyone to use this software for any purpose,
+// including commercial applications, and to alter it and redistribute it
+// freely, subject to the following restrictions:
+//
+// 1. The origin of this software must not be misrepresented; you must not
+// claim that you wrote the original software. If you use this software
+// in a product, an acknowledgment in the product documentation would be
+// appreciated but is not required.
+//
+// 2. Altered source versions must be plainly marked as such, and must not be
+// misrepresented as being the original software.
+//
+// 3. This notice may not be removed or altered from any source distribution.
+//
+//------------------------------------------------------------------------------
+
+texture2ddecoder-1.0.6/src/Texture2DDecoder/unitycrunch/crnlib.h
+// File: crnlib.h - Advanced DXTn texture compression library.
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+// See copyright notice and license at the end of this file.
+//
+// This header file contains the public crnlib declarations for DXTn,
+// clustered DXTn, and CRN compression/decompression.
+//
+// Note: This library does NOT need to be linked into your game executable if
+// all you want to do is transcode .CRN files to raw DXTn bits at run-time.
+// The crn_decomp.h header file library contains all the code necessary for
+// decompression.
+//
+// Important: If compiling with gcc, be sure strict aliasing is disabled: -fno-strict-aliasing
+
+//------------------------------------------------------------------------------
+//
+// crnlib uses the ZLIB license:
+// http://opensource.org/licenses/Zlib
+//
+// Copyright (c) 2010-2016 Richard Geldreich, Jr. and Binomial LLC
+//
+// This software is provided 'as-is', without any express or implied
+// warranty.  In no event will the authors be held liable for any damages
+// arising from the use of this software.
+//
+// Permission is granted to anyone to use this software for any purpose,
+// including commercial applications, and to alter it and redistribute it
+// freely, subject to the following restrictions:
+//
+// 1. The origin of this software must not be misrepresented; you must not
+// claim that you wrote the original software. If you use this software
+// in a product, an acknowledgment in the product documentation would be
+// appreciated but is not required.
+//
+// 2. Altered source versions must be plainly marked as such, and must not be
+// misrepresented as being the original software.
+//
+// 3. This notice may not be removed or altered from any source distribution.
+//
+//------------------------------------------------------------------------------

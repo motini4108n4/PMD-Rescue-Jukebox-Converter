@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "catalog": [
+    {
+      "game": "Red",
+      "total": 59,
+      "defaultCount": 57,
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "first": "0040",
+      "last": "0109"
+    },
+    {
+      "game": "Blue",
+      "total": 59,
+      "defaultCount": 57,
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "first": "0040",
+      "last": "0109"
+    },
+    {
+      "game": "DX",
+      "total": 87,
+      "defaultCount": 87,
+      "languages": [
+        "ja",
+        "ja-kana",
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es"
+      ],
+      "first": "BGM_SYS_TITLE_01",
+      "last": "BGM_CAMP_TOZASARETA_01"
+    }
+  ],
+  "formats": [
+    {
+      "format": "WAV",
+      "tagsVerified": true,
+      "overwriteProtected": true,
+      "filename": "01 BGM_SYS_TITLE_01 \u30DD\u30B1\u30E2\u30F3\u304D\u3085\u3046\u3058\u3087\u305F\u3044\u306E\u30C6\u30FC\u30DE \u30A4\u30F3\u30C8\u30ED.wav"
+    },
+    {
+      "format": "FLAC",
+      "tagsVerified": true,
+      "overwriteProtected": true,
+      "filename": "01 BGM_SYS_TITLE_01 \u30DD\u30B1\u30E2\u30F3\u304D\u3085\u3046\u3058\u3087\u305F\u3044\u306E\u30C6\u30FC\u30DE \u30A4\u30F3\u30C8\u30ED.flac"
+    },
+    {
+      "format": "MP3",
+      "tagsVerified": true,
+      "overwriteProtected": true,
+      "filename": "01 BGM_SYS_TITLE_01 \u30DD\u30B1\u30E2\u30F3\u304D\u3085\u3046\u3058\u3087\u305F\u3044\u306E\u30C6\u30FC\u30DE \u30A4\u30F3\u30C8\u30ED.mp3"
+    },
+    {
+      "format": "ALAC",
+      "tagsVerified": true,
+      "overwriteProtected": true,
+      "filename": "01 BGM_SYS_TITLE_01 \u30DD\u30B1\u30E2\u30F3\u304D\u3085\u3046\u3058\u3087\u305F\u3044\u306E\u30C6\u30FC\u30DE \u30A4\u30F3\u30C8\u30ED.m4a"
+    }
+  ],
+  "dxLanguages": [
+    {
+      "language": "ja",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "ja-kana",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "en",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "fr",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "it",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "de",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    },
+    {
+      "language": "es",
+      "uiLanguage": "ko",
+      "filenameAndTags": true
+    }
+  ],
+  "loopSeconds": 1.2499773242630385,
+  "parallel": true,
+  "cancellation": true,
+  "inputProtection": true,
+  "settings": true,
+  "manualGuiVerified": false
+}

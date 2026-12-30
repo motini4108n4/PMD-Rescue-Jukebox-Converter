@@ -1,0 +1,77 @@
+{
+  "samples": [
+    {
+      "case": "red22",
+      "codec": "alac",
+      "rate": 44100,
+      "channels": 2,
+      "decoded_bytes": 113650302,
+      "decoded_sha256": "81b0ea9036a3276a185ed9a13f8f9612092b8e84822586ca0c3139a160fd75f1",
+      "decode_ok": true,
+      "native_sha256": "1549a389ec035d0be8b15664780939a6f77a2ee9265ad6634b11a828a7bbccaa",
+      "passes": 2,
+      "stop": "timed_native_capture"
+    },
+    {
+      "case": "red32",
+      "codec": "alac",
+      "rate": 44100,
+      "channels": 2,
+      "decoded_bytes": 44349924,
+      "decoded_sha256": "7c8888b51dbd73e28f1eb97b66f2d6f59390a9211918c3560a73e2958545031f",
+      "decode_ok": true,
+      "native_sha256": "4e9dc354348b398c371d86621fa629df2c18a968f5ca76cc985fa7ba2797a157",
+      "passes": 1,
+      "stop": "timed_native_capture"
+    },
+    {
+      "case": "red40",
+      "codec": "alac",
+      "rate": 44100,
+      "channels": 2,
+      "decoded_bytes": 5072490,
+      "decoded_sha256": "9634633d0a77897fa2c75ef4770d5869191ee555a3c9e1abebd5c683078a78b7",
+      "decode_ok": true,
+      "native_sha256": "d3d76cac5f39f003ba782f7dba3375fb979812bd2bd2ce5231f339f6fcd26e7a",
+      "passes": 1,
+      "stop": "target_player_stopped"
+    },
+    {
+      "case": "red32_twopass",
+      "codec": "alac",
+      "rate": 44100,
+      "channels": 2,
+      "decoded_bytes": 71010396,
+      "decoded_sha256": "6034520a980e4bb6ad90b723089ca2e48557983fdac3f40f6cd4c72be39d53cc",
+      "decode_ok": true,
+      "native_sha256": "05ec0f05fc0c9421155a069cfe257982e95fa61895e6b0b67106e66c60c0925c",
+      "passes": 2,
+      "stop": "timed_native_capture"
+    },
+    {
+      "case": "blue",
+      "codec": "flac",
+      "rate": 65456,
+      "channels": 2,
+      "decoded_bytes": 25413366,
+      "decoded_sha256": "cd0ca24983684cf53a613d0e695e6ba2b9244fb8ea2937b7b61ac507d7b80293",
+      "decode_ok": true,
+      "native_sha256": null,
+      "passes": null,
+      "stop": null
+    },
+    {
+      "case": "dx",
+      "codec": "flac",
+      "rate": 48000,
+      "channels": 2,
+      "decoded_bytes": 6091056,
+      "decoded_sha256": "cb5283ab33edd35e61b7bff78d2e2e2375c21c992b24021928da96903d1d3070",
+      "decode_ok": true,
+      "native_sha256": null,
+      "passes": null,
+      "stop": null
+    }
+  ],
+  "red0032_prior_native_and_decoded_match": true
+}

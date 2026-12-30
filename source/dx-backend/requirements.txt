@@ -1,0 +1,3 @@
+UnityPy==1.25.4
+mutagen==1.48.1
+PyInstaller==6.22.3

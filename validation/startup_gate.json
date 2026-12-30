@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "step": "startup",
+      "locked": true
+    },
+    {
+      "step": "startup language ja",
+      "locked": true
+    },
+    {
+      "step": "startup language en",
+      "locked": true
+    },
+    {
+      "step": "startup language ko",
+      "locked": true
+    },
+    {
+      "step": "startup language zh-CN",
+      "locked": true
+    },
+    {
+      "step": "startup language zh-TW",
+      "locked": true
+    },
+    {
+      "step": "startup language fr",
+      "locked": true
+    },
+    {
+      "step": "startup language de",
+      "locked": true
+    },
+    {
+      "step": "startup language it",
+      "locked": true
+    },
+    {
+      "step": "startup language es",
+      "locked": true
+    },
+    {
+      "step": "cancel red",
+      "locked": true
+    },
+    {
+      "step": "invalid red",
+      "locked": true
+    },
+    {
+      "step": "loading",
+      "locked": true
+    },
+    {
+      "step": "red metadata",
+      "game": "Red",
+      "tracks": 59,
+      "unlocked": true
+    },
+    {
+      "step": "loaded language and output",
+      "independent": true
+    },
+    {
+      "step": "cancel switch",
+      "locked": true
+    },
+    {
+      "step": "blue metadata",
+      "game": "Blue",
+      "tracks": 59,
+      "unlocked": true
+    },
+    {
+      "step": "blue worker setting",
+      "workers": 6
+    },
+    {
+      "step": "invalid DX folder",
+      "locked": true
+    },
+    {
+      "step": "real DX metadata",
+      "game": "DX",
+      "tracks": 87,
+      "unlocked": true
+    },
+    {
+      "step": "wrong game after DX",
+      "locked": true
+    }
+  ],
+  "manualDialogsVerified": false
+}

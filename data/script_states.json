@@ -1,0 +1,508 @@
+{
+  "BGM_CAMP_DENSETSU_01": [
+    true,
+    true
+  ],
+  "BGM_CAMP_HIROBA": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_CAMP_HOME01": [
+    true,
+    true,
+    null,
+    null,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_CAMP_HOME_SHINKA": [
+    true
+  ],
+  "BGM_CAMP_MYSTIC_03": [
+    true,
+    true
+  ],
+  "BGM_DUN_AYASHIIMORI_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_CHINMOKU_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_CHITEI_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_CHITEI_02": [
+    true
+  ],
+  "BGM_DUN_DENJIHA_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_EVENTFLOOR_01": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_EVENTFLOOR_01_B": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_EVENTFLOOR_01_C": [
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_EVENTFLOOR_02": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_GENERAL_02": [
+    true
+  ],
+  "BGM_DUN_GUNJYOU_01": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_HAGANE_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_HONOO_01": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_HONOO_02": [
+    true
+  ],
+  "BGM_DUN_JUHYOU_02": [
+    true,
+    true
+  ],
+  "BGM_DUN_KYOUKOKU_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_RAIMEI_01": [
+    true,
+    true
+  ],
+  "BGM_DUN_RAIMEI_02": [
+    true,
+    true
+  ],
+  "BGM_DUN_REIHOU_01": [
+    true
+  ],
+  "BGM_DUN_REIHOU_02": [
+    true
+  ],
+  "BGM_DUN_TENKUU_01": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_DUN_TENKUU_02": [
+    true
+  ],
+  "BGM_ENV_BOOOM": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_ENV_BOOOM_04": [
+    true
+  ],
+  "BGM_ENV_BREEZE_LP": [
+    true,
+    true
+  ],
+  "BGM_ENV_SEA_02_LP": [
+    true,
+    true,
+    true
+  ],
+  "BGM_ENV_WATER_STREAM_LP": [
+    true
+  ],
+  "BGM_EVE_CALMLY": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_CALMLY_02": [
+    true,
+    true
+  ],
+  "BGM_EVE_CLEARED": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "BGM_EVE_DISASTER": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_DREAM_01": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_DREAM_02": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ENV_HONOO": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ENV_MYSTIC": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ENV_SOUL": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ESCAPE_01": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ESCAPE_02": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_ESCAPE_03": [
+    true
+  ],
+  "BGM_EVE_FEAR": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_FEAR_B": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_FEAR_C": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_FEAR_D": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_LEGEND": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_MOMENT": [
+    true,
+    true
+  ],
+  "BGM_EVE_NAZO": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_SEPARATION_01": [
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_SEPARATION_02": [
+    true
+  ],
+  "BGM_EVE_TENKUU_CLEAR": [
+    true
+  ],
+  "BGM_EVE_TENSION": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "BGM_EVE_YUME": [
+    true
+  ],
+  "BGM_SYS_ENDING_01_A2": [
+    false
+  ],
+  "BGM_SYS_ENDING_01_BC": [
+    true
+  ],
+  "BGM_SYS_ENDING_02_A": [
+    false
+  ],
+  "BGM_SYS_ENDING_02_B": [
+    false
+  ]
+}

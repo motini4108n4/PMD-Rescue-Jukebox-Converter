@@ -1,0 +1,32 @@
+[
+  {
+    "test": "verify",
+    "exit": 0,
+    "seconds": 23.29
+  },
+  {
+    "test": "gate",
+    "exit": 0,
+    "seconds": 7.3
+  },
+  {
+    "test": "red22",
+    "exit": 0,
+    "seconds": 21.65
+  },
+  {
+    "test": "red32",
+    "exit": 0,
+    "seconds": 13.52
+  },
+  {
+    "test": "red40",
+    "exit": 0,
+    "seconds": 2.58
+  },
+  {
+    "test": "blue",
+    "exit": 0,
+    "seconds": 8.07
+  }
+]

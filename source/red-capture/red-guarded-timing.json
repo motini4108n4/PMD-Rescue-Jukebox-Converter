@@ -1,0 +1,592 @@
+{
+  "0001": {
+    "max_ticks": 1560,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 30.136871,
+    "loop_seconds": 0.463644,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0002": {
+    "max_ticks": 1944,
+    "loop_tick": 408,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 48.821731,
+    "loop_seconds": 10.246536,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0003": {
+    "max_ticks": 1842,
+    "loop_tick": 18,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 57.825122,
+    "loop_seconds": 0.565066,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0004": {
+    "max_ticks": 792,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 5,
+    "end_seconds": 25.500429,
+    "loop_seconds": 0.77274,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0005": {
+    "max_ticks": 3108,
+    "loop_tick": 1572,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 92.922019,
+    "loop_seconds": 46.999168,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0006": {
+    "max_ticks": 3108,
+    "loop_tick": 804,
+    "longest_track": 0,
+    "tracks": 8,
+    "end_seconds": 92.922019,
+    "loop_seconds": 24.037742,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0007": {
+    "max_ticks": 4632,
+    "loop_tick": 792,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 89.483325,
+    "loop_seconds": 15.300258,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0008": {
+    "max_ticks": 1560,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 9,
+    "end_seconds": 34.980297,
+    "loop_seconds": 0.538158,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0009": {
+    "max_ticks": 972,
+    "loop_tick": 12,
+    "longest_track": 0,
+    "tracks": 9,
+    "end_seconds": 25.969006,
+    "loop_seconds": 0.320605,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0010": {
+    "max_ticks": 3192,
+    "loop_tick": 312,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 41.321689,
+    "loop_seconds": 4.038962,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0011": {
+    "max_ticks": 1956,
+    "loop_tick": 36,
+    "longest_track": 0,
+    "tracks": 10,
+    "end_seconds": 44.657364,
+    "loop_seconds": 0.821915,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0012": {
+    "max_ticks": 2532,
+    "loop_tick": 228,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 77.547315,
+    "loop_seconds": 6.982934,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0013": {
+    "max_ticks": 3480,
+    "loop_tick": 408,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 65.221587,
+    "loop_seconds": 7.646669,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0014": {
+    "max_ticks": 3480,
+    "loop_tick": 408,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 92.975454,
+    "loop_seconds": 10.90057,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0015": {
+    "max_ticks": 2136,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 57.067692,
+    "loop_seconds": 0.64121,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0016": {
+    "max_ticks": 1560,
+    "loop_tick": 408,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 55.968475,
+    "loop_seconds": 14.637909,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0017": {
+    "max_ticks": 3288,
+    "loop_tick": 792,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 66.592764,
+    "loop_seconds": 16.040593,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0018": {
+    "max_ticks": 2346,
+    "loop_tick": 42,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 58.917583,
+    "loop_seconds": 1.05479,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0019": {
+    "max_ticks": 3096,
+    "loop_tick": 1560,
+    "longest_track": 0,
+    "tracks": 10,
+    "end_seconds": 65.892481,
+    "loop_seconds": 33.201638,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0020": {
+    "max_ticks": 3216,
+    "loop_tick": 912,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 80.766815,
+    "loop_seconds": 22.904022,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0021": {
+    "max_ticks": 2088,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 52.438156,
+    "loop_seconds": 0.602737,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0022": {
+    "max_ticks": 10776,
+    "loop_tick": 1944,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 233.300951,
+    "loop_seconds": 42.087699,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0023": {
+    "max_ticks": 4242,
+    "loop_tick": 1170,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 129.919317,
+    "loop_seconds": 35.833475,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0024": {
+    "max_ticks": 4452,
+    "loop_tick": 2148,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 135.520163,
+    "loop_seconds": 68.237846,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0025": {
+    "max_ticks": 5640,
+    "loop_tick": 1992,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 138.865975,
+    "loop_seconds": 49.046281,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0032": {
+    "max_ticks": 8676,
+    "loop_tick": 3300,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 162.604163,
+    "loop_seconds": 61.848056,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0033": {
+    "max_ticks": 2736,
+    "loop_tick": 432,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 83.795203,
+    "loop_seconds": 13.230821,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0036": {
+    "max_ticks": 1560,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 7,
+    "end_seconds": 47.777966,
+    "loop_seconds": 0.735046,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0039": {
+    "max_ticks": 4248,
+    "loop_tick": 1176,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 127.005386,
+    "loop_seconds": 35.159683,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0040": {
+    "max_ticks": 876,
+    "loop_tick": -1,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 18.977904,
+    "loop_seconds": -1.0,
+    "jumps": 0,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0041": {
+    "max_ticks": 1956,
+    "loop_tick": 420,
+    "longest_track": 0,
+    "tracks": 6,
+    "end_seconds": 70.175857,
+    "loop_seconds": 15.068436,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0042": {
+    "max_ticks": 4680,
+    "loop_tick": 840,
+    "longest_track": 0,
+    "tracks": 9,
+    "end_seconds": 131.155183,
+    "loop_seconds": 22.188112,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0043": {
+    "max_ticks": 1548,
+    "loop_tick": -1,
+    "longest_track": 11,
+    "tracks": 12,
+    "end_seconds": 29.905049,
+    "loop_seconds": -1.0,
+    "jumps": 0,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0044": {
+    "max_ticks": 8292,
+    "loop_tick": 4452,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 188.999644,
+    "loop_seconds": 111.227073,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0045": {
+    "max_ticks": 1909,
+    "loop_tick": -1,
+    "longest_track": 9,
+    "tracks": 11,
+    "end_seconds": 63.434824,
+    "loop_seconds": -1.0,
+    "jumps": 0,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0100": {
+    "max_ticks": 2112,
+    "loop_tick": -1,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 40.694435,
+    "loop_seconds": -1.0,
+    "jumps": 0,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0101": {
+    "max_ticks": 3480,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 61.855633,
+    "loop_seconds": 0.251141,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0102": {
+    "max_ticks": 2490,
+    "loop_tick": 114,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 52.409569,
+    "loop_seconds": 2.683731,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0103": {
+    "max_ticks": 1608,
+    "loop_tick": 72,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 30.037539,
+    "loop_seconds": 1.25008,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0104": {
+    "max_ticks": 6312,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 161.573094,
+    "loop_seconds": 0.433089,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0105": {
+    "max_ticks": 3480,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 62.426376,
+    "loop_seconds": 0.430527,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0106": {
+    "max_ticks": 1944,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 10,
+    "end_seconds": 57.887907,
+    "loop_seconds": 0.484343,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0107": {
+    "max_ticks": 1656,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 34.591008,
+    "loop_seconds": 0.418568,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0108": {
+    "max_ticks": 4302,
+    "loop_tick": 414,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 114.769741,
+    "loop_seconds": 10.865838,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0109": {
+    "max_ticks": 2136,
+    "loop_tick": 216,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 39.933228,
+    "loop_seconds": 3.948905,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0110": {
+    "max_ticks": 2520,
+    "loop_tick": 120,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 53.223023,
+    "loop_seconds": 2.374336,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0111": {
+    "max_ticks": 3096,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 84.312265,
+    "loop_seconds": 0.453145,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0112": {
+    "max_ticks": 1560,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 10,
+    "end_seconds": 43.321752,
+    "loop_seconds": 0.460424,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0113": {
+    "max_ticks": 2616,
+    "loop_tick": 120,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 72.804136,
+    "loop_seconds": 3.139257,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0114": {
+    "max_ticks": 792,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 7,
+    "end_seconds": 21.159931,
+    "loop_seconds": 0.64121,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0115": {
+    "max_ticks": 3288,
+    "loop_tick": 120,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 87.6519,
+    "loop_seconds": 3.024955,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0116": {
+    "max_ticks": 1560,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 10,
+    "end_seconds": 39.002134,
+    "loop_seconds": 0.426939,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0120": {
+    "max_ticks": 3720,
+    "loop_tick": 72,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 89.666851,
+    "loop_seconds": 1.574458,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0121": {
+    "max_ticks": 1944,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 11,
+    "end_seconds": 54.083454,
+    "loop_seconds": 0.460424,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0123": {
+    "max_ticks": 3096,
+    "loop_tick": 120,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 84.740219,
+    "loop_seconds": 3.199347,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0124": {
+    "max_ticks": 5070,
+    "loop_tick": 798,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 144.659864,
+    "loop_seconds": 22.641413,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0125": {
+    "max_ticks": 1656,
+    "loop_tick": 120,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 46.413173,
+    "loop_seconds": 3.551846,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0126": {
+    "max_ticks": 3096,
+    "loop_tick": 24,
+    "longest_track": 0,
+    "tracks": 12,
+    "end_seconds": 94.85764,
+    "loop_seconds": 0.735046,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  },
+  "0128": {
+    "max_ticks": 2904,
+    "loop_tick": 408,
+    "longest_track": 0,
+    "tracks": 7,
+    "end_seconds": 55.148191,
+    "loop_seconds": 7.659788,
+    "jumps": 1,
+    "basis": "VG Music Studio MP2K parsed longest-track ticks, tempo integration"
+  }
+}

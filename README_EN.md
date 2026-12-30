@@ -1,8 +1,4 @@
-# PMD Rescue Jukebox Converter
-
-[Japanese README](README.md) | [Windows x64 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/latest)
-
-I have included the track-name tables that I compiled and matched.
+# PMD Rescue Jukebox Converter v1.1
 
 A Windows application for extracting music from your own Pokémon Mystery Dungeon: Red Rescue Team, Blue Rescue Team and Rescue Team DX data and converting it to tagged audio files.
 
@@ -26,14 +22,16 @@ A Windows application for extracting music from your own Pokémon Mystery Dungeo
 - Sample rate, channels, bit depth, FLAC compression level and MP3 bitrate
 - Common and per-track loop counts and target duration
 - Fade-out and parallel conversion for Red and Blue. DX runs sequentially.
-- Title, artist, album, genre and track number tags
+- Title, artist, album, genre, composer and track number tags
+- The initial genre is Soundtrack in all interface languages. Composer presets follow the music staff credits of the selected game; Japanese, English, custom or no composer can be selected.
+- Track names can be edited in your saved settings, and selected tracks can be previewed.
 - Optional embedding of cover art that you have the right to use
 - Interface language and title language are independent
 - Red uses mGBA capture, 5 Hz DC removal and SOXR. The verified Japanese B24J_00 ROM is supported. Blue uses VG Music Studio and DX uses extracted audio.
 
 The interface supports Japanese, English, Korean, Simplified Chinese, Traditional Chinese, French, German, Italian and Spanish.
 
-Red and Blue each support 57 tracks plus two optional unused tracks, for a total of 59. Titles are available in Japanese and English. English titles may be estimates.
+Red and Blue each support 57 tracks plus two optional unused tracks, for a total of 59. Titles are available in Japanese and English. Some English titles have not been confirmed as official names.
 
 DX supports 87 tracks. Titles are available in Japanese (kanji or kana), English, French, German, Italian and Spanish. Non-Japanese titles include translations.
 
@@ -64,3 +62,8 @@ The application's original code is GPL-3.0-or-later. Third-party software and ma
 - The separate Source ZIP includes application and third-party source and build information in `SOURCE_BUILD.md`, `source/`, `third_party/` and `licenses/`.
 
 Game names, logos, music and images belong to their respective rights holders. This is an unofficial fan-made tool.
+
+
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.1 release](https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1)
+
+

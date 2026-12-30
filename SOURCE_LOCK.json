@@ -1,0 +1,22 @@
+{
+  "release": "v1.1",
+  "release_url": "https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/tag/v1.1",
+  "source": "Git commit tagged v1.1",
+  "candidate_source_archive_sha256": "0c4418df1ae8c220b679cda87a627e054f9acc8f6153895298d2ceaf5478cee6",
+  "assets": [
+    {
+      "file": "PMD_Rescue_Jukebox_Converter_V1.1_Windows_x64.zip",
+      "sha256": "109159d09b1a48784effa0eb860126bb5ea5bdf7e20127e1d471290f4d4b887b",
+      "bytes": 116350868,
+      "url": "https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/download/v1.1/PMD_Rescue_Jukebox_Converter_V1.1_Windows_x64.zip",
+      "role": "windows_runtime"
+    },
+    {
+      "file": "PMD_Rescue_Jukebox_Converter_V1.1_ThirdParty_Corresponding_Source.zip",
+      "sha256": "c03b6858a66e8235590479183c99cfb4664ea8bc8c4385abb47ecba37812c204",
+      "bytes": 261004663,
+      "url": "https://github.com/motini4108n4/PMD-Rescue-Jukebox-Converter/releases/download/v1.1/PMD_Rescue_Jukebox_Converter_V1.1_ThirdParty_Corresponding_Source.zip",
+      "role": "corresponding_source"
+    }
+  ]
+}

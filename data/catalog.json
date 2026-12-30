@@ -1,0 +1,2273 @@
+{
+  "BGM_CAMP_CALMLY_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_CALMLY_02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_CALMLY_03": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_DAICHI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_DARK_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_DENSETSU_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/sub/s09/s09_02_uzushionoishi.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub09Flow.data",
+        "text_id": "DEBUG_FLOW_SUB09FLOW_14889_0",
+        "script": "script/event/sub/s09/s09_02_uzushionoishi.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_CAMP_HIROBA": {
+    "names": {
+      "ja": "ポケモン広場",
+      "en": "Pokémon Square"
+    },
+    "name_source": "official",
+    "basis": "CAMP_HIROBA; m09 return to square",
+    "scenes": [
+      "script/event/main/m09/m09_01_kikan.lua",
+      "script/event/main/m10/m10_01_gaisen.lua",
+      "script/event/main/m02/m02_03_hatsutegami.lua",
+      "script/event/main/m02/m02_09_pokemonhiroba.lua",
+      "script/event/main/m04/m04_01_watakkonoirai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_8708_0",
+        "script": "script/event/main/m09/m09_01_kikan.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90142_0",
+        "script": "script/event/main/m10/m10_01_gaisen.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90659_0",
+        "script": "script/event/main/m02/m02_03_hatsutegami.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_82711_0",
+        "script": "script/event/main/m02/m02_09_pokemonhiroba.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90970_0",
+        "script": "script/event/main/m04/m04_01_watakkonoirai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_99967_0",
+        "script": "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_30024_0",
+        "script": "script/event/main/m09/m09_16_senbatsutaihensei.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_41967_0",
+        "script": "script/event/main/m03/m03_02_kyuujotaisaakuruhe.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_CAMP_HIROBA_INTROCUT": {
+    "names": {
+      "ja": "ポケモン広場（イントロカット）",
+      "en": "Pokémon Square (Intro Cut)"
+    },
+    "name_source": "reference",
+    "basis": "CAMP_HIROBA variant; audio comparison pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_HOME01": {
+    "names": {
+      "ja": "救助基地にて",
+      "en": "At the Rescue Base"
+    },
+    "name_source": "official",
+    "basis": "CAMP_HOME01; camp return scenes",
+    "scenes": [
+      "script/event/main/m03/m03_05_0_campikou.lua",
+      "script/event/main/m09/m09_15_matajishin.lua",
+      "script/event/main/m02/m02_03_hatsutegami.lua",
+      "script/event/main/m05/m05_09_aibounoomoi.lua",
+      "script/event/main/m10/m10_03_saigonoyume.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_28849_0",
+        "script": "script/event/main/m03/m03_05_0_campikou.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_66914_0",
+        "script": "script/event/main/m09/m09_15_matajishin.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90659_0",
+        "script": "script/event/main/m02/m02_03_hatsutegami.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65112_0",
+        "script": "script/event/main/m05/m05_09_aibounoomoi.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4832_0",
+        "script": "script/event/main/m10/m10_03_saigonoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_23794_0",
+        "script": "script/event/main/m02/m02_08_1kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_88721_0",
+        "script": "script/event/main/m03/m03_01_3kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_82540_0",
+        "script": "script/event/main/m09/m09_02_kikangonoasa.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_CAMP_HOME_SHINKA": {
+    "names": {
+      "ja": "救助基地にて（進化）",
+      "en": "At the Rescue Base (Evolution)"
+    },
+    "name_source": "reference",
+    "basis": "CAMP_HOME_SHINKA; evolution scene",
+    "scenes": [
+      "script/event/sub/s00/s00_02_buruugahen.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_82957_0",
+        "script": "script/event/sub/s00/s00_02_buruugahen.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_CAMP_ITADAKI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_IYASHI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_KAIRYU_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_KAITEI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_MINAMI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_MYSTIC_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_MYSTIC_02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_MYSTIC_03": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m09/m09_08_mankii1st.lua",
+      "script/event/main/m09/m09_10_mankii1stretry.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_75813_0",
+        "script": "script/event/main/m09/m09_08_mankii1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_9729_0",
+        "script": "script/event/main/m09/m09_10_mankii1stretry.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_CAMP_MYSTIC_04": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_MYSTIC_06": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_NAZO_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_NIJI_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_SAIGO_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_CAMP_TOZASARETA_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_AYASHIIMORI_01": {
+    "names": {
+      "ja": "怪しい森",
+      "en": "Sinister Woods"
+    },
+    "name_source": "official",
+    "basis": "m03 ayashiimori trial",
+    "scenes": [
+      "script/event/main/m03/m03_09_ayashiimoriretry.lua",
+      "script/event/main/m03/m03_07_ayashiimoritry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_12727_0",
+        "script": "script/event/main/m03/m03_09_ayashiimoriretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_60260_0",
+        "script": "script/event/main/m03/m03_07_ayashiimoritry1st.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_CHIISANAMORI_01": {
+    "names": {
+      "ja": "小さな森",
+      "en": "Tiny Woods"
+    },
+    "name_source": "official",
+    "basis": "CHIISANAMORI dungeon name",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_CHINMOKU_01": {
+    "names": {
+      "ja": "沈黙の谷",
+      "en": "Silent Chasm"
+    },
+    "name_source": "official",
+    "basis": "m04 chinmokunotani trial",
+    "scenes": [
+      "script/event/main/m04/m04_04_chinmokunotaniretry.lua",
+      "script/event/main/m04/m04_02_chinmokunotanitry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_77149_0",
+        "script": "script/event/main/m04/m04_04_chinmokunotaniretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_69068_0",
+        "script": "script/event/main/m04/m04_02_chinmokunotanitry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_CHITEI_01": {
+    "names": {
+      "ja": "マグマの地底",
+      "en": "Magma Cavern"
+    },
+    "name_source": "official",
+    "basis": "m09 magumanochitei trial",
+    "scenes": [
+      "script/event/main/m09/m09_23_magumanochiteiretry.lua",
+      "script/event/main/m09/m09_21_magumanochiteitry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65320_0",
+        "script": "script/event/main/m09/m09_23_magumanochiteiretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_84213_0",
+        "script": "script/event/main/m09/m09_21_magumanochiteitry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_CHITEI_02": {
+    "names": {
+      "ja": "マグマの地底 最下層",
+      "en": "Magma Cavern Pit"
+    },
+    "name_source": "reference",
+    "basis": "m09 magumanchuukei; reference title",
+    "scenes": [
+      "script/event/main/m09/m09_24_magumanchuukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_79779_0",
+        "script": "script/event/main/m09/m09_24_magumanchuukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_DENJIHA_01": {
+    "names": {
+      "ja": "電磁波の洞窟",
+      "en": "Thunderwave Cave"
+    },
+    "name_source": "official",
+    "basis": "m02 denjihanodoukutsu",
+    "scenes": [
+      "script/event/main/m02/m02_06_denjihanodoukutsuretry.lua",
+      "script/event/main/m02/m02_04_denjihanodoukutsutry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_73178_0",
+        "script": "script/event/main/m02/m02_06_denjihanodoukutsuretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_7740_0",
+        "script": "script/event/main/m02/m02_04_denjihanodoukutsutry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_EVENTFLOOR_01": {
+    "names": {
+      "ja": "奥底にひそむもの",
+      "en": "In the Depths of the Pit"
+    },
+    "name_source": "reference",
+    "basis": "Event floor; exact scene comparison pending",
+    "scenes": [
+      "script/event/main/m02/m02_17_eaamudo1st.lua",
+      "script/event/main/m02/m02_19_haganeyamaclear.lua",
+      "script/event/main/m07/m07_20_honoonoyamaclear.lua",
+      "script/event/main/m01/m01_03_chiisanamoriclear.lua",
+      "script/event/main/m04/m04_14_raimeinoyamaclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_95151_0",
+        "script": "script/event/main/m02/m02_17_eaamudo1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_47680_0",
+        "script": "script/event/main/m02/m02_19_haganeyamaclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_32655_0",
+        "script": "script/event/main/m07/m07_20_honoonoyamaclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65150_0",
+        "script": "script/event/main/m01/m01_03_chiisanamoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_11129_0",
+        "script": "script/event/main/m04/m04_14_raimeinoyamaclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_11103_0",
+        "script": "script/event/main/m08/m08_12_juhyounomoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_75980_0",
+        "script": "script/event/main/m04/m04_05_chinmokunotaniclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4984_0",
+        "script": "script/event/main/m05/m05_05_ooinarukyoukokuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_EVENTFLOOR_01_B": {
+    "names": {
+      "ja": "奥底にひそむもの B",
+      "en": "In the Depths of the Pit B"
+    },
+    "name_source": "reference",
+    "basis": "Event floor variant B; scene comparison pending",
+    "scenes": [
+      "script/event/main/m08/m08_12_juhyounomoriclear.lua",
+      "script/event/sub/s04/s04_09_suikun.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_11103_0",
+        "script": "script/event/main/m08/m08_12_juhyounomoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_69249_0",
+        "script": "script/event/sub/s04/s04_09_suikun.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_EVENTFLOOR_01_C": {
+    "names": {
+      "ja": "奥底にひそむもの C",
+      "en": "In the Depths of the Pit C"
+    },
+    "name_source": "reference",
+    "basis": "Event floor variant C; scene comparison pending",
+    "scenes": [
+      "script/event/sub/s09/s09_03_rugia.lua",
+      "script/event/sub/s05/s05_01_saikyounopokemon.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub09Flow.data",
+        "text_id": "DEBUG_FLOW_SUB09FLOW_71155_0",
+        "script": "script/event/sub/s09/s09_03_rugia.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub05Flow.data",
+        "text_id": "DEBUG_FLOW_SUB05FLOW_94573_0",
+        "script": "script/event/sub/s05/s05_01_saikyounopokemon.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_EVENTFLOOR_01_D": {
+    "names": {
+      "ja": "奥底にひそむもの D",
+      "en": "In the Depths of the Pit D"
+    },
+    "name_source": "reference",
+    "basis": "Event floor variant D; comparison pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_EVENTFLOOR_02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m10/m10_10_rekkuuza1st.lua",
+      "script/event/main/m10/m10_10_rekkuuza1stretry.lua",
+      "script/event/main/m10/m10_11_tenkuunotouclear.lua",
+      "script/event/revisit/01_bossstart/rekkuuza_start.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_66715_0",
+        "script": "script/event/main/m10/m10_10_rekkuuza1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_97449_0",
+        "script": "script/event/main/m10/m10_10_rekkuuza1stretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_0",
+        "script": "script/event/main/m10/m10_11_tenkuunotouclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "bossREKKUUZA_Flow.data",
+        "text_id": "DEBUG_FLOW_BOSSREKKUUZA_FLOW_39933_0",
+        "script": "script/event/revisit/01_bossstart/rekkuuza_start.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_GENERAL_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_GENERAL_02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/sub/s08/s08_07_yamigouryuu.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_40930_0",
+        "script": "script/event/sub/s08/s08_07_yamigouryuu.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_GUNJYOU_01": {
+    "names": {
+      "ja": "群青の洞窟",
+      "en": "Lapis Cave"
+    },
+    "name_source": "reference",
+    "basis": "m07 iwanoyokoana; cave name requires listening confirmation",
+    "scenes": [
+      "script/event/main/m07/m07_09_iwanoyokoanatoppa.lua",
+      "script/event/main/m07/m07_08_iwanoyokoanahaitai.lua",
+      "script/event/main/m07/m07_05_gunjounodoukutsutry1st.lua",
+      "script/event/main/m07/m07_06_gunjounodoukutsuhaitai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_31279_0",
+        "script": "script/event/main/m07/m07_09_iwanoyokoanatoppa.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_69235_0",
+        "script": "script/event/main/m07/m07_08_iwanoyokoanahaitai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_38261_1",
+        "script": "script/event/main/m07/m07_05_gunjounodoukutsutry1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_43729_0",
+        "script": "script/event/main/m07/m07_06_gunjounodoukutsuhaitai.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_HAGANE_01": {
+    "names": {
+      "ja": "ハガネ山",
+      "en": "Mt. Steel"
+    },
+    "name_source": "official",
+    "basis": "m02 haganeyama trial",
+    "scenes": [
+      "script/event/main/m02/m02_16_haganeyamaretry.lua",
+      "script/event/main/m02/m02_14_haganeyamatry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_52700_0",
+        "script": "script/event/main/m02/m02_16_haganeyamaretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_88712_0",
+        "script": "script/event/main/m02/m02_14_haganeyamatry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_HONOO_01": {
+    "names": {
+      "ja": "炎の山",
+      "en": "Mt. Blaze"
+    },
+    "name_source": "official",
+    "basis": "m07 honoonoyama",
+    "scenes": [
+      "script/event/main/m07/m07_12_otte.lua",
+      "script/event/main/m07/m07_14_honoonoyamahaitai.lua",
+      "script/event/main/m07/m07_16_iwanoyokoana2toppa.lua",
+      "script/event/main/m07/m07_15_iwanoyokoana2haitai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63562_0",
+        "script": "script/event/main/m07/m07_12_otte.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_67429_0",
+        "script": "script/event/main/m07/m07_14_honoonoyamahaitai.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_46945_0",
+        "script": "script/event/main/m07/m07_16_iwanoyokoana2toppa.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_58078_0",
+        "script": "script/event/main/m07/m07_15_iwanoyokoana2haitai.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_HONOO_02": {
+    "names": {
+      "ja": "炎の山 山頂",
+      "en": "Mt. Blaze Peak"
+    },
+    "name_source": "reference",
+    "basis": "m07 honoonoyamachuukei",
+    "scenes": [
+      "script/event/main/m07/m07_17_honoonoyamachukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_13187_0",
+        "script": "script/event/main/m07/m07_17_honoonoyamachukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_JUHYOU_01": {
+    "names": {
+      "ja": "樹氷の森",
+      "en": "Frosty Forest"
+    },
+    "name_source": "official",
+    "basis": "JUHYOU; m08 forest context",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_JUHYOU_02": {
+    "names": {
+      "ja": "樹氷の森 奥地",
+      "en": "Frosty Grotto"
+    },
+    "name_source": "reference",
+    "basis": "m08 juhyounomori chūkei",
+    "scenes": [
+      "script/event/main/m08/m08_10_furiizaahaitai.lua",
+      "script/event/main/m08/m08_08_juhyounomorichukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_41613_0",
+        "script": "script/event/main/m08/m08_10_furiizaahaitai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_21412_0",
+        "script": "script/event/main/m08/m08_08_juhyounomorichukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_KYOUKOKU_01": {
+    "names": {
+      "ja": "大いなる峡谷",
+      "en": "Great Canyon"
+    },
+    "name_source": "official",
+    "basis": "m05 ooinarukyoukoku",
+    "scenes": [
+      "script/event/main/m05/m05_04_ooinarukyoukokuretry.lua",
+      "script/event/main/m05/m05_02_ooinarukyoukokutry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_42704_0",
+        "script": "script/event/main/m05/m05_04_ooinarukyoukokuretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_74657_0",
+        "script": "script/event/main/m05/m05_02_ooinarukyoukokutry1st.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_MAGNA": {
+    "names": {
+      "ja": "マグナゲートメドレー",
+      "en": "Gates to Infinity Medley"
+    },
+    "name_source": "official",
+    "basis": "MAGNA medley; audition pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_DUN_RAIMEI_01": {
+    "names": {
+      "ja": "ライメイの山",
+      "en": "Mt. Thunder"
+    },
+    "name_source": "official",
+    "basis": "m04 raimeinoyama trial",
+    "scenes": [
+      "script/event/main/m04/m04_09_raimeinoyamaretry.lua",
+      "script/event/main/m04/m04_07_raimeinoyamatry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_66449_0",
+        "script": "script/event/main/m04/m04_09_raimeinoyamaretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_34735_0",
+        "script": "script/event/main/m04/m04_07_raimeinoyamatry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_RAIMEI_02": {
+    "names": {
+      "ja": "ライメイの山 山頂",
+      "en": "Mt. Thunder Peak"
+    },
+    "name_source": "reference",
+    "basis": "m04 raimeinoyama chūkei",
+    "scenes": [
+      "script/event/main/m04/m04_10_raimeinoyamachuukei1st.lua",
+      "script/event/main/m04/m04_11_raimeinoyamachuukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_46805_0",
+        "script": "script/event/main/m04/m04_10_raimeinoyamachuukei1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_77454_0",
+        "script": "script/event/main/m04/m04_11_raimeinoyamachuukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_REIHOU_01": {
+    "names": {
+      "ja": "氷雪の霊峰",
+      "en": "Mt. Freeze"
+    },
+    "name_source": "official",
+    "basis": "REIHOU; snow mountain scene",
+    "scenes": [
+      "script/event/sub/s08/s08_04_hyousetsugouryuu.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_41593_0",
+        "script": "script/event/sub/s08/s08_04_hyousetsugouryuu.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_REIHOU_02": {
+    "names": {
+      "ja": "氷雪の霊峰 奥地",
+      "en": "Mt. Freeze Peak"
+    },
+    "name_source": "reference",
+    "basis": "m08 hyousetsu chūkei",
+    "scenes": [
+      "script/event/main/m08/m08_19_hyousetsuchuukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_79239_0",
+        "script": "script/event/main/m08/m08_19_hyousetsuchuukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_TENKUU_01": {
+    "names": {
+      "ja": "天空の塔",
+      "en": "Sky Tower"
+    },
+    "name_source": "official",
+    "basis": "m10 tenkuunotou trial",
+    "scenes": [
+      "script/event/main/m10/m10_08_tenkuunotouretry.lua",
+      "script/event/main/m10/m10_06_tenkuunotoutry1st.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_98673_0",
+        "script": "script/event/main/m10/m10_08_tenkuunotouretry.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_75289_0",
+        "script": "script/event/main/m10/m10_06_tenkuunotoutry1st.lua",
+        "title_in_flow": true
+      }
+    ]
+  },
+  "BGM_DUN_TENKUU_02": {
+    "names": {
+      "ja": "天空の塔 最上階",
+      "en": "Sky Tower Summit"
+    },
+    "name_source": "official",
+    "basis": "m10 tenkuunotou chūkei",
+    "scenes": [
+      "script/event/main/m10/m10_09_tenkuunotouchukeiyarare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65728_0",
+        "script": "script/event/main/m10/m10_09_tenkuunotouchukeiyarare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_DUN_TUTORIAL_01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_ENV_BOOOM": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/sub/s03/s03_05_rejiaisu.lua",
+      "script/event/sub/s05/s05_02_myuutsuu.lua",
+      "script/event/sub/s03/s03_03_rejirokku.lua",
+      "script/event/sub/s10/s10_02_deokishisu.lua",
+      "script/event/sub/s03/s03_07_rejisuchiru.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub03Flow.data",
+        "text_id": "DEBUG_FLOW_SUB03FLOW_95752_0",
+        "script": "script/event/sub/s03/s03_05_rejiaisu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub05Flow.data",
+        "text_id": "DEBUG_FLOW_SUB05FLOW_92544_0",
+        "script": "script/event/sub/s05/s05_02_myuutsuu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub03Flow.data",
+        "text_id": "DEBUG_FLOW_SUB03FLOW_81105_0",
+        "script": "script/event/sub/s03/s03_03_rejirokku.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub10Flow.data",
+        "text_id": "DEBUG_FLOW_SUB10FLOW_69190_0",
+        "script": "script/event/sub/s10/s10_02_deokishisu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub03Flow.data",
+        "text_id": "DEBUG_FLOW_SUB03FLOW_99535_0",
+        "script": "script/event/sub/s03/s03_07_rejisuchiru.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub10Flow.data",
+        "text_id": "DEBUG_FLOW_SUB10FLOW_71443_0",
+        "script": "script/event/sub/s10/s10_02_deokishisu2nd.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_ENV_BOOOM_02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_ENV_BOOOM_03": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_ENV_BOOOM_04": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m08/m08_07_nanimonokaga.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_38573_0",
+        "script": "script/event/main/m08/m08_07_nanimonokaga.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_ENV_BREEZE_LP": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m07/m07_03_shuppatsu.lua",
+      "script/event/main/m07/m07_01_tabidachinoasa.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_25212_0",
+        "script": "script/event/main/m07/m07_03_shuppatsu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_2002_0",
+        "script": "script/event/main/m07/m07_01_tabidachinoasa.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_ENV_SEA_02_LP": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m09/m09_07_soonanonotanomi.lua",
+      "script/event/main/m02/m02_10_perippaarenrakujo.lua",
+      "script/event/sub/s01/s01_01_dooburunoirai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_24077_0",
+        "script": "script/event/main/m09/m09_07_soonanonotanomi.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_25217_0",
+        "script": "script/event/main/m02/m02_10_perippaarenrakujo.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub01Flow.data",
+        "text_id": "DEBUG_FLOW_SUB01FLOW_38801_0",
+        "script": "script/event/sub/s01/s01_01_dooburunoirai.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_ENV_WATER_STREAM_LP": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m02/m02_09_pokemonhiroba.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_82711_0",
+        "script": "script/event/main/m02/m02_09_pokemonhiroba.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_ENV_WATERFALL_LP": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_EVE_BOSS01": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_EVE_BOSS02": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_EVE_CALMLY": {
+    "names": {
+      "ja": "穏やかな場面（参考名）",
+      "en": "Calmly"
+    },
+    "name_source": "reference",
+    "basis": "m05 and m09 calm scenes",
+    "scenes": [
+      "script/event/main/m05/m05_07_hirobadenouwasa.lua",
+      "script/event/main/m03/m03_12_ayashiimoriclear.lua",
+      "script/event/main/m09/m09_05_dkirukotowoyarou.lua",
+      "script/event/main/m01/m01_01_chiisanamoritry1st.lua",
+      "script/event/main/m03/m03_03_kyuujotaisaakuruopen.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_52199_0",
+        "script": "script/event/main/m05/m05_07_hirobadenouwasa.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_37318_0",
+        "script": "script/event/main/m03/m03_12_ayashiimoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_89068_0",
+        "script": "script/event/main/m09/m09_05_dkirukotowoyarou.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_45390_0",
+        "script": "script/event/main/m01/m01_01_chiisanamoritry1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_23024_0",
+        "script": "script/event/main/m03/m03_03_kyuujotaisaakuruopen.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub10Flow.data",
+        "text_id": "DEBUG_FLOW_SUB10FLOW_54730_0",
+        "script": "script/event/sub/s10/s10_01_kaimononikitaneiteio.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_CALMLY_02": {
+    "names": {
+      "ja": "穏やかな場面 02（参考名）",
+      "en": "Calmly 02"
+    },
+    "name_source": "reference",
+    "basis": "mystery cave and revisit scenes; exact title pending",
+    "scenes": [
+      "script/event/revisit/01_bossstart/serebii_start.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "bossSEREBII_Flow.data",
+        "text_id": "DEBUG_FLOW_BOSSSEREBII_FLOW_89961_0",
+        "script": "script/event/revisit/01_bossstart/serebii_start.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_CHUKEI": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_EVE_CLEARED": {
+    "names": {
+      "ja": "救助成功！",
+      "en": "A Successful Rescue!"
+    },
+    "name_source": "official",
+    "basis": "m02 and m03 dungeon clear scenes",
+    "scenes": [
+      "script/event/main/m02/m02_19_haganeyamaclear.lua",
+      "script/event/main/m03/m03_12_ayashiimoriclear.lua",
+      "script/event/main/m01/m01_03_chiisanamoriclear.lua",
+      "script/event/main/m09/m09_11_himitsukichikensetsu.lua",
+      "script/event/main/m02/m02_07_denjihanodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_47680_0",
+        "script": "script/event/main/m02/m02_19_haganeyamaclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_37318_0",
+        "script": "script/event/main/m03/m03_12_ayashiimoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65150_0",
+        "script": "script/event/main/m01/m01_03_chiisanamoriclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_42095_0",
+        "script": "script/event/main/m09/m09_11_himitsukichikensetsu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_8446_0",
+        "script": "script/event/main/m02/m02_07_denjihanodoukutsuclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "generalFlow.data",
+        "text_id": "DEBUG_FLOW_GENERALFLOW_66439_0",
+        "script": "script/event/orei/orei.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_DISASTER": {
+    "names": {
+      "ja": "大変だ！",
+      "en": "It's a Disaster!"
+    },
+    "name_source": "reference",
+    "basis": "m10 disaster scene; audition pending",
+    "scenes": [
+      "script/event/main/m10/m10_01_gaisen.lua",
+      "script/event/main/m10/m10_05_harukatenkuuhe.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90142_0",
+        "script": "script/event/main/m10/m10_01_gaisen.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_83939_0",
+        "script": "script/event/main/m10/m10_05_harukatenkuuhe.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_DREAM_01": {
+    "names": {
+      "ja": "夢の中のサーナイト",
+      "en": "Gardevoir In a Dream"
+    },
+    "name_source": "reference",
+    "basis": "m02 2kaimenoyume; audition pending",
+    "scenes": [
+      "script/event/main/m02/m02_08_1kaimenoyume.lua",
+      "script/event/main/m02/m02_11_2kaimenoyume.lua",
+      "script/event/main/m03/m03_01_3kaimenoyume.lua",
+      "script/event/main/m06/m06_01_4kaimenoyume.lua",
+      "script/event/main/m08/m08_13_yukiyamanomichi.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_23794_0",
+        "script": "script/event/main/m02/m02_08_1kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_78289_0",
+        "script": "script/event/main/m02/m02_11_2kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_88721_0",
+        "script": "script/event/main/m03/m03_01_3kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_80315_0",
+        "script": "script/event/main/m06/m06_01_4kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63336_0",
+        "script": "script/event/main/m08/m08_13_yukiyamanomichi.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_DREAM_02": {
+    "names": {
+      "ja": "夢の場面 02（参考名）",
+      "en": "Dream Scene 02"
+    },
+    "name_source": "reference",
+    "basis": "m10 saigonoyume; exact title pending",
+    "scenes": [
+      "script/event/main/m10/m10_03_saigonoyume.lua",
+      "script/event/main/m09/m09_04_5kaimenoyume.lua",
+      "script/event/main/m09/m09_19_6kaimenoyume.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4832_0",
+        "script": "script/event/main/m10/m10_03_saigonoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_40651_0",
+        "script": "script/event/main/m09/m09_04_5kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_50618_0",
+        "script": "script/event/main/m09/m09_19_6kaimenoyume.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ENV_HONOO": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m07/m07_12_otte.lua",
+      "script/event/main/m07/m07_11_honoonoyamada.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63562_0",
+        "script": "script/event/main/m07/m07_12_otte.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63900_1",
+        "script": "script/event/main/m07/m07_11_honoonoyamada.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ENV_HONOU": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_EVE_ENV_MYSTIC": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m10/m10_03_saigonoyume.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4832_0",
+        "script": "script/event/main/m10/m10_03_saigonoyume.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ENV_SOUL": {
+    "names": {},
+    "name_source": "unmatched",
+    "basis": "No title match",
+    "scenes": [
+      "script/event/main/m10/m10_12_samayoutamashii.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_1",
+        "script": "script/event/main/m10/m10_12_samayoutamashii.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ESCAPE_01": {
+    "names": {
+      "ja": "逃亡の旅",
+      "en": "The Escape"
+    },
+    "name_source": "official",
+    "basis": "m07 toubounotabi",
+    "scenes": [
+      "script/event/main/m07/m07_03_shuppatsu.lua",
+      "script/event/main/m07/m07_04_toubounotabi.lua",
+      "script/event/main/m07/m07_21_honoonoyamawokoe.lua",
+      "script/event/main/m08/m08_20_hyousetsunoreihouclear.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_25212_0",
+        "script": "script/event/main/m07/m07_03_shuppatsu.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_38261_0",
+        "script": "script/event/main/m07/m07_04_toubounotabi.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_70963_0",
+        "script": "script/event/main/m07/m07_21_honoonoyamawokoe.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_72309_0",
+        "script": "script/event/main/m08/m08_20_hyousetsunoreihouclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ESCAPE_02": {
+    "names": {
+      "ja": "逃亡の旅（雪）",
+      "en": "The Escape (Snow)"
+    },
+    "name_source": "reference",
+    "basis": "m08 cold and frost forest scenes; audition pending",
+    "scenes": [
+      "script/event/main/m08/m08_01_samui.lua",
+      "script/event/main/m08/m08_02_juhyouda.lua",
+      "script/event/main/m08/m08_13_yukiyamanomichi.lua",
+      "script/event/main/m08/m08_04_juhyounomorihaitai.lua",
+      "script/event/main/m08/m08_06_yukinoyokoanatoppa.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_32860_0",
+        "script": "script/event/main/m08/m08_01_samui.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_32860_1",
+        "script": "script/event/main/m08/m08_02_juhyouda.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63336_0",
+        "script": "script/event/main/m08/m08_13_yukiyamanomichi.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_56547_0",
+        "script": "script/event/main/m08/m08_04_juhyounomorihaitai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63156_0",
+        "script": "script/event/main/m08/m08_06_yukinoyokoanatoppa.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_36208_0",
+        "script": "script/event/main/m08/m08_05_yukinoyokoanahaitai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_46927_0",
+        "script": "script/event/main/m08/m08_18_yukinoyokoana2toppa.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_78072_0",
+        "script": "script/event/main/m08/m08_17_yukinoyokoana2haitai.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_ESCAPE_03": {
+    "names": {
+      "ja": "逃亡の旅（別版）",
+      "en": "The Escape (Variation)"
+    },
+    "name_source": "reference",
+    "basis": "m10 world saved; audition pending",
+    "scenes": [
+      "script/event/main/m10/m10_13_sekaihasukuwareta.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_2",
+        "script": "script/event/main/m10/m10_13_sekaihasukuwareta.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_FEAR": {
+    "names": {
+      "ja": "せまるきょうふ",
+      "en": "Rising Fear"
+    },
+    "name_source": "reference",
+    "basis": "m04 and m07 boss scenes",
+    "scenes": [
+      "script/event/main/m04/m04_12_sandaa1st.lua",
+      "script/event/main/m07/m07_18_faiyaa1st.lua",
+      "script/event/main/m08/m08_09_furiizaa1st.lua",
+      "script/event/main/m09/m09_25_guraadon1st.lua",
+      "script/event/main/m04/m04_01_watakkonoirai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_11784_0",
+        "script": "script/event/main/m04/m04_12_sandaa1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4118_0",
+        "script": "script/event/main/m07/m07_18_faiyaa1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_27374_0",
+        "script": "script/event/main/m08/m08_09_furiizaa1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_2473_0",
+        "script": "script/event/main/m09/m09_25_guraadon1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_90970_0",
+        "script": "script/event/main/m04/m04_01_watakkonoirai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_92725_0",
+        "script": "script/event/main/m04/m04_13_sandaa1stretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_42309_0",
+        "script": "script/event/main/m07/m07_19_faiyaa1stretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_99967_0",
+        "script": "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_FEAR_B": {
+    "names": {
+      "ja": "せまるきょうふ B",
+      "en": "Rising Fear B"
+    },
+    "name_source": "reference",
+    "basis": "boss scene variant B",
+    "scenes": [
+      "script/event/sub/s05/s05_01_saikyounopokemon.lua",
+      "script/event/revisit/01_bossstart/sandaa_start.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub05Flow.data",
+        "text_id": "DEBUG_FLOW_SUB05FLOW_94573_0",
+        "script": "script/event/sub/s05/s05_01_saikyounopokemon.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "bossSANDAA_Flow.data",
+        "text_id": "DEBUG_FLOW_BOSSSANDAA_FLOW_85152_0",
+        "script": "script/event/revisit/01_bossstart/sandaa_start.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_FEAR_C": {
+    "names": {
+      "ja": "せまるきょうふ C",
+      "en": "Rising Fear C"
+    },
+    "name_source": "reference",
+    "basis": "m09 Groudon boss scene",
+    "scenes": [
+      "script/event/main/m09/m09_25_guraadon1st.lua",
+      "script/event/main/m09/m09_26_guraadon1stretry.lua",
+      "script/event/sub/s04/s04_03_entei.lua",
+      "script/event/sub/s04/s04_12_houou.lua",
+      "script/event/sub/s04/s04_06_raikou.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_2473_0",
+        "script": "script/event/main/m09/m09_25_guraadon1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_68824_0",
+        "script": "script/event/main/m09/m09_26_guraadon1stretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_58222_0",
+        "script": "script/event/sub/s04/s04_03_entei.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_95450_0",
+        "script": "script/event/sub/s04/s04_12_houou.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_39171_0",
+        "script": "script/event/sub/s04/s04_06_raikou.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_41697_0",
+        "script": "script/event/sub/s04/s04_04_enteiretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub04Flow.data",
+        "text_id": "DEBUG_FLOW_SUB04FLOW_65406_0",
+        "script": "script/event/sub/s04/s04_07_raikouretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "bossENTEI_Flow.data",
+        "text_id": "DEBUG_FLOW_BOSSENTEI_FLOW_64845_0",
+        "script": "script/event/revisit/01_bossstart/entei_start.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_FEAR_D": {
+    "names": {
+      "ja": "せまるきょうふ D",
+      "en": "Rising Fear D"
+    },
+    "name_source": "reference",
+    "basis": "Kyogre and Mewtwo boss scenes",
+    "scenes": [
+      "script/event/sub/s02/s02_04_kaiooga.lua",
+      "script/event/sub/s05/s05_02_myuutsuu.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "sub02Flow.data",
+        "text_id": "DEBUG_FLOW_SUB02FLOW_84895_0",
+        "script": "script/event/sub/s02/s02_04_kaiooga.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub05Flow.data",
+        "text_id": "DEBUG_FLOW_SUB05FLOW_92544_0",
+        "script": "script/event/sub/s05/s05_02_myuutsuu.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_LEGEND": {
+    "names": {
+      "ja": "キュウコン伝説",
+      "en": "The Legend of Ninetales"
+    },
+    "name_source": "reference",
+    "basis": "m05 legend scene; audition pending",
+    "scenes": [
+      "script/event/main/m05/m05_08_kyuukondensetsu.lua",
+      "script/event/main/m05/m05_05_ooinarukyoukokuclear.lua",
+      "script/event/main/m08/m08_20_hyousetsunoreihouclear.lua",
+      "script/event/sub/s08/s08_05_kyuukontoau.lua",
+      "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_16589_0",
+        "script": "script/event/main/m05/m05_08_kyuukondensetsu.lua",
+        "title_in_flow": true
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_4984_0",
+        "script": "script/event/main/m05/m05_05_ooinarukyoukokuclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_72309_0",
+        "script": "script/event/main/m08/m08_20_hyousetsunoreihouclear.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_36295_0",
+        "script": "script/event/sub/s08/s08_05_kyuukontoau.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub08Flow.data",
+        "text_id": "DEBUG_FLOW_SUB08FLOW_2229_0",
+        "script": "script/event/sub/s08/s08_08_yaminodoukutsuclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_MOMENT": {
+    "names": {
+      "ja": "そのとき（参考名）",
+      "en": "At Just Such a Moment"
+    },
+    "name_source": "reference",
+    "basis": "m05 partner scene; audition pending",
+    "scenes": [
+      "script/event/main/m05/m05_09_aibounoomoi.lua",
+      "script/event/main/m06/m06_03_gengaabakurosuru.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_65112_0",
+        "script": "script/event/main/m05/m05_09_aibounoomoi.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_99967_0",
+        "script": "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_NAZO": {
+    "names": {
+      "ja": "不思議な場面（参考名）",
+      "en": "Puzzling..."
+    },
+    "name_source": "reference",
+    "basis": "m03 and m06 rescue scenes; audition pending",
+    "scenes": [
+      "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+      "script/event/main/m03/m03_04_kyuujotaihahokanimoita.lua",
+      "script/event/sub/s06/s06_06_imoutoga.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_99967_0",
+        "script": "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_35106_0",
+        "script": "script/event/main/m03/m03_04_kyuujotaihahokanimoita.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "sub06Flow.data",
+        "text_id": "DEBUG_FLOW_SUB06FLOW_46390_0",
+        "script": "script/event/sub/s06/s06_06_imoutoga.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_SEPARATION_01": {
+    "names": {
+      "ja": "ずっと忘れない",
+      "en": "You Will Never Forget"
+    },
+    "name_source": "reference",
+    "basis": "m10 wakare; audition pending",
+    "scenes": [
+      "script/event/main/m10/m10_14_wakare.lua",
+      "script/event/main/m10/m10_13_sekaihasukuwareta.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_3",
+        "script": "script/event/main/m10/m10_14_wakare.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_2",
+        "script": "script/event/main/m10/m10_13_sekaihasukuwareta.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_SEPARATION_02": {
+    "names": {
+      "ja": "戦いが終わって",
+      "en": "After the Battle"
+    },
+    "name_source": "reference",
+    "basis": "m10 wakare; audition pending",
+    "scenes": [
+      "script/event/main/m10/m10_14_wakare.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_3",
+        "script": "script/event/main/m10/m10_14_wakare.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_TENKUU_CLEAR": {
+    "names": {
+      "ja": "戦いが終わって",
+      "en": "After the Battle"
+    },
+    "name_source": "reference",
+    "basis": "m10 tenkuunotouclear; audition pending",
+    "scenes": [
+      "script/event/main/m10/m10_11_tenkuunotouclear.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_0",
+        "script": "script/event/main/m10/m10_11_tenkuunotouclear.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_TENSION": {
+    "names": {
+      "ja": "決戦！",
+      "en": "Decisive Battle!"
+    },
+    "name_source": "reference",
+    "basis": "boss approach scenes; audition pending",
+    "scenes": [
+      "script/event/main/m07/m07_12_otte.lua",
+      "script/event/main/m02/m02_17_eaamudo1st.lua",
+      "script/event/main/m03/m03_10_ijiwaruzu1st.lua",
+      "script/event/main/m07/m07_11_honoonoyamada.lua",
+      "script/event/main/m03/m03_06_kyatapiinoirai.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63562_0",
+        "script": "script/event/main/m07/m07_12_otte.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_95151_0",
+        "script": "script/event/main/m02/m02_17_eaamudo1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_81245_0",
+        "script": "script/event/main/m03/m03_10_ijiwaruzu1st.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_63900_1",
+        "script": "script/event/main/m07/m07_11_honoonoyamada.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_91839_0",
+        "script": "script/event/main/m03/m03_06_kyatapiinoirai.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_94452_0",
+        "script": "script/event/main/m02/m02_18_eaamudo1stretry.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_48168_0",
+        "script": "script/event/main/m03/m03_05_ijiwaruzutoujou.lua",
+        "title_in_flow": false
+      },
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_99967_0",
+        "script": "script/event/main/m06/m06_03_gengaabakurosuru.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_EVE_YUME": {
+    "names": {
+      "ja": "オープニング（性格診断）",
+      "en": "Opening (Personality Test)"
+    },
+    "name_source": "reference",
+    "basis": "personality test scene; audition pending",
+    "scenes": [
+      "script/event/seikaku/01_seikakushindan/seikakushindan.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_82829_1",
+        "script": "script/event/seikaku/01_seikakushindan/seikakushindan.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_SYS_ENDING_01_A2": {
+    "names": {
+      "ja": "エンディング A2",
+      "en": "Ending A2"
+    },
+    "name_source": "reference",
+    "basis": "m10 tamashiiganoboru, non-loop",
+    "scenes": [
+      "script/event/main/m10/m10_15_tamashiiganoboru.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_4",
+        "script": "script/event/main/m10/m10_15_tamashiiganoboru.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_SYS_ENDING_01_BC": {
+    "names": {
+      "ja": "エンディング BC",
+      "en": "Ending BC"
+    },
+    "name_source": "reference",
+    "basis": "m10 tamashiiganoboru, loop",
+    "scenes": [
+      "script/event/main/m10/m10_15_tamashiiganoboru.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_4",
+        "script": "script/event/main/m10/m10_15_tamashiiganoboru.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_SYS_ENDING_02_A": {
+    "names": {
+      "ja": "エピローグ A",
+      "en": "Epilogue A"
+    },
+    "name_source": "reference",
+    "basis": "m10 epilogue, non-loop",
+    "scenes": [
+      "script/event/main/m10/m10_17_epilogue.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_6",
+        "script": "script/event/main/m10/m10_17_epilogue.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_SYS_ENDING_02_B": {
+    "names": {
+      "ja": "エピローグ B",
+      "en": "Epilogue B"
+    },
+    "name_source": "reference",
+    "basis": "m10 epilogue, non-loop",
+    "scenes": [
+      "script/event/main/m10/m10_17_epilogue.lua"
+    ],
+    "audition": "not verified",
+    "game_flow": [
+      {
+        "flow": "mainFlow.data",
+        "text_id": "DEBUG_FLOW_MAINFLOW_85617_6",
+        "script": "script/event/main/m10/m10_17_epilogue.lua",
+        "title_in_flow": false
+      }
+    ]
+  },
+  "BGM_SYS_MONSTER": {
+    "names": {
+      "ja": "モンスターハウスだ！",
+      "en": "It's a Monster House!"
+    },
+    "name_source": "reference",
+    "basis": "SYS_MONSTER; script confirmation pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_SYS_SHOP": {
+    "names": {
+      "ja": "カクレオン商店",
+      "en": "Kecleon Shop"
+    },
+    "name_source": "reference",
+    "basis": "SYS_SHOP; script confirmation pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_SYS_STEAL": {
+    "names": {
+      "ja": "みんな つかまえて～！",
+      "en": "It's a Thief!"
+    },
+    "name_source": "reference",
+    "basis": "SYS_STEAL; script confirmation pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_SYS_TITLE_01": {
+    "names": {
+      "ja": "トップメニュー 01",
+      "en": "Title Screen 01"
+    },
+    "name_source": "reference",
+    "basis": "SYS_TITLE_01; audition pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  },
+  "BGM_SYS_TITLE_02": {
+    "names": {
+      "ja": "トップメニュー 02",
+      "en": "Title Screen 02"
+    },
+    "name_source": "reference",
+    "basis": "SYS_TITLE_02; audition pending",
+    "scenes": [],
+    "audition": "not verified",
+    "game_flow": []
+  }
+}

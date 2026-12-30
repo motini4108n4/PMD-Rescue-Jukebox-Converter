@@ -1,0 +1,14 @@
+{
+  "sources_sha256": {
+    "赤_最終曲順.csv": "89af5eaedc197d0e03ae2e3345cd8cd58d777d3f79f294c24dfa061bd8aa5e65",
+    "青_最終曲順.csv": "614a3cad6a93d65d641f31473d7887d84e1e1b1f4f5b3e595910a2e6e25fddaa",
+    "DX_最終曲順.csv": "dc2cae4bf32a90ce548e93d48994cd99dc2eba9bc2e613b6e3b6e8be8c44eb08",
+    "救助隊_日英曲名確認_修正入力版.xlsx": "8681e48f1cb45dfa4d7469d827900f776e2859499a3854fd3098287906369138",
+    "validation.json": "1e56d006304cbbb68f72f1aa2e2b60bcf3ae4428fd4c25197a0b378b7e5e604f",
+    "dx_titles_multilang.json": "5005f07f76cb79de774053c9dde3658733745579ef1e0dad9313fdfed0a58e31",
+    "DX_全6言語_曲名対応表.csv": "35fce5a7cabaf701837e54481236719dbc5122dd1e4b77cf1eb951f32367a627",
+    "DX_曲名根拠一覧.csv": "0567609a4d3d0cfb11d1441c0c6f8a4484deffa5700ad891cff55ffeaaa5d89f",
+    "DX_検証.json": "79cd8333a3b81a36ffb01962df578d2d5a5e6f12fb7446dd5e94bc7a86245c92"
+  },
+  "policy": "User final order and Japanese titles; other title languages retain authority labels. No audio included."
+}

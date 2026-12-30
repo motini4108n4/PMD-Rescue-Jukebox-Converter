@@ -1,0 +1,12 @@
+[
+  {
+    "test": "red32_twopass",
+    "exit": 0,
+    "seconds": 16.04
+  },
+  {
+    "test": "dx",
+    "exit": 0,
+    "seconds": 8.8
+  }
+]

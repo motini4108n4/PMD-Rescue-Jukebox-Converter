@@ -1,0 +1,4562 @@
+[
+  {
+    "game": "Red",
+    "id": "0040",
+    "source_id": "ID0040",
+    "track_no": 1,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ イントロ",
+      "en": "Intro"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ イントロ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0040",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0043",
+    "source_id": "ID0043",
+    "track_no": 2,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ",
+      "en": "Title"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0043",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0008",
+    "source_id": "ID0008",
+    "track_no": 3,
+    "titles": {
+      "ja": "トップメニュー",
+      "en": "File Select"
+    },
+    "optional_unused": false,
+    "original_ja": "トップメニュー",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0008",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0012",
+    "source_id": "ID0012",
+    "track_no": 4,
+    "titles": {
+      "ja": "ようこそ！ ポケモン達の世界へ！",
+      "en": "Dream"
+    },
+    "optional_unused": false,
+    "original_ja": "ようこそ！ ポケモン達の世界へ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0012",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0101",
+    "source_id": "ID0101",
+    "track_no": 5,
+    "titles": {
+      "ja": "ほのぼの",
+      "en": "Awakening"
+    },
+    "optional_unused": false,
+    "original_ja": "ほのぼの",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0101",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0010",
+    "source_id": "ID0010",
+    "track_no": 6,
+    "titles": {
+      "ja": "大変だ！",
+      "en": "There's Trouble!"
+    },
+    "optional_unused": false,
+    "original_ja": "大変だ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0010",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0125",
+    "source_id": "ID0125",
+    "track_no": 7,
+    "titles": {
+      "ja": "小さな森",
+      "en": "Tiny Woods"
+    },
+    "optional_unused": false,
+    "original_ja": "小さな森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0125",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0114",
+    "source_id": "ID0114",
+    "track_no": 8,
+    "titles": {
+      "ja": "奥底にひそむもの",
+      "en": "At the End of the Road"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0103",
+    "source_id": "ID0103",
+    "track_no": 9,
+    "titles": {
+      "ja": "救助成功！",
+      "en": "Happiness"
+    },
+    "optional_unused": false,
+    "original_ja": "救助成功！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0103",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0001",
+    "source_id": "ID0001",
+    "track_no": 10,
+    "titles": {
+      "ja": "救助基地にて",
+      "en": "At The Rescue Base"
+    },
+    "optional_unused": false,
+    "original_ja": "救助基地にて",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0001",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0014",
+    "source_id": "ID0014",
+    "track_no": 11,
+    "titles": {
+      "ja": "電磁波の洞窟",
+      "en": "Thunderwave Cave"
+    },
+    "optional_unused": false,
+    "original_ja": "電磁波の洞窟",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0014",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0007",
+    "source_id": "ID0007",
+    "track_no": 12,
+    "titles": {
+      "ja": "ポケモンひろば",
+      "en": "Pokémon Square"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモンひろば",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0007",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0004",
+    "source_id": "ID0004",
+    "track_no": 13,
+    "titles": {
+      "ja": "夢の中",
+      "en": "Personality Test"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0004",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0120",
+    "source_id": "ID0120",
+    "track_no": 14,
+    "titles": {
+      "ja": "ハガネ山",
+      "en": "Mt. Steel"
+    },
+    "optional_unused": false,
+    "original_ja": "ハガネ山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0120",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0011",
+    "source_id": "ID0011",
+    "track_no": 15,
+    "titles": {
+      "ja": "ボスバトル！",
+      "en": "Versus Boss"
+    },
+    "optional_unused": false,
+    "original_ja": "ボスバトル！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0011",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0110",
+    "source_id": "ID0110",
+    "track_no": 16,
+    "titles": {
+      "ja": "マクノシタ訓練所",
+      "en": "Makuhita Dojo"
+    },
+    "optional_unused": false,
+    "original_ja": "マクノシタ訓練所",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0110",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0015",
+    "source_id": "ID0015",
+    "track_no": 17,
+    "titles": {
+      "ja": "怪しい森",
+      "en": "Sinister Woods"
+    },
+    "optional_unused": false,
+    "original_ja": "怪しい森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0015",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0113",
+    "source_id": "ID0113",
+    "track_no": 18,
+    "titles": {
+      "ja": "沈黙の谷",
+      "en": "Silent Chasm"
+    },
+    "optional_unused": false,
+    "original_ja": "沈黙の谷",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0113",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0009",
+    "source_id": "ID0009",
+    "track_no": 19,
+    "titles": {
+      "ja": "せまるきょうふ",
+      "en": "Danger"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0111",
+    "source_id": "ID0111",
+    "track_no": 20,
+    "titles": {
+      "ja": "ライメイの山",
+      "en": "Mt. Thunder"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0111",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0126",
+    "source_id": "ID0126",
+    "track_no": 21,
+    "titles": {
+      "ja": "ライメイの山 山頂",
+      "en": "Mt. Thunder Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山 山頂",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0126",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0020",
+    "source_id": "ID0020",
+    "track_no": 22,
+    "titles": {
+      "ja": "大いなる峡谷",
+      "en": "Great Canyon"
+    },
+    "optional_unused": false,
+    "original_ja": "大いなる峡谷",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0020",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0006",
+    "source_id": "ID0006",
+    "track_no": 23,
+    "titles": {
+      "ja": "キュウコン伝説",
+      "en": "The Legend of Ninetales"
+    },
+    "optional_unused": false,
+    "original_ja": "キュウコン伝説",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0006",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0024",
+    "source_id": "ID0024",
+    "track_no": 24,
+    "titles": {
+      "ja": "逃亡の旅",
+      "en": "The Escape"
+    },
+    "optional_unused": false,
+    "original_ja": "逃亡の旅",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0024",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0102",
+    "source_id": "ID0102",
+    "track_no": 25,
+    "titles": {
+      "ja": "群青の洞窟",
+      "en": "Lapis Cave"
+    },
+    "optional_unused": false,
+    "original_ja": "群青の洞窟",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0102",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0025",
+    "source_id": "ID0025",
+    "track_no": 26,
+    "titles": {
+      "ja": "炎の山",
+      "en": "Mt. Blaze"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0025",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0033",
+    "source_id": "ID0033",
+    "track_no": 27,
+    "titles": {
+      "ja": "炎の山 山頂",
+      "en": "Mt. Blaze Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山 山頂",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0033",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0017",
+    "source_id": "ID0017",
+    "track_no": 28,
+    "titles": {
+      "ja": "カクレオンの商店",
+      "en": "Kecleon Shop"
+    },
+    "optional_unused": false,
+    "original_ja": "カクレオンの商店",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0017",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0018",
+    "source_id": "ID0018",
+    "track_no": 29,
+    "titles": {
+      "ja": "みんな　つかまえて～！",
+      "en": "It's a Thief!"
+    },
+    "optional_unused": false,
+    "original_ja": "みんな　つかまえて～！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0018",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0036",
+    "source_id": "ID0036",
+    "track_no": 30,
+    "titles": {
+      "ja": "氷雪の地へ",
+      "en": "Escape Through the Snow"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の地へ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0036",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0104",
+    "source_id": "ID0104",
+    "track_no": 31,
+    "titles": {
+      "ja": "樹氷の森",
+      "en": "Frosty Forest"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0104",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0039",
+    "source_id": "ID0039",
+    "track_no": 32,
+    "titles": {
+      "ja": "樹氷の森 奥地",
+      "en": "Frosty Grotto"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森 奥地",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0039",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0005",
+    "source_id": "ID0005",
+    "track_no": 33,
+    "titles": {
+      "ja": "夢の中のサーナイト",
+      "en": "Benevolent Spirit"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中のサーナイト",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0005",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0115",
+    "source_id": "ID0115",
+    "track_no": 34,
+    "titles": {
+      "ja": "氷雪の霊峰",
+      "en": "Mt. Freeze"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0115",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0123",
+    "source_id": "ID0123",
+    "track_no": 35,
+    "titles": {
+      "ja": "氷雪の霊峰 奥地",
+      "en": "Mt. Freeze Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰 奥地",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0123",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0128",
+    "source_id": "ID0128",
+    "track_no": 36,
+    "titles": {
+      "ja": "モンスターハウスだ！",
+      "en": "Monster House!"
+    },
+    "optional_unused": false,
+    "original_ja": "モンスターハウスだ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0128",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0108",
+    "source_id": "ID0108",
+    "track_no": 37,
+    "titles": {
+      "ja": "マグマの地底",
+      "en": "Magma Cavern"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0108",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0124",
+    "source_id": "ID0124",
+    "track_no": 38,
+    "titles": {
+      "ja": "マグマの地底 最下層",
+      "en": "Magma Cavern Pit"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底 最下層",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0124",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0019",
+    "source_id": "ID0019",
+    "track_no": 39,
+    "titles": {
+      "ja": "巨星接近！",
+      "en": "World Calamity"
+    },
+    "optional_unused": false,
+    "original_ja": "巨星接近！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0019",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0022",
+    "source_id": "ID0022",
+    "track_no": 40,
+    "titles": {
+      "ja": "天空の塔",
+      "en": "Sky Tower"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0022",
+    "review_status": "OK"
+  },
+  {
+    "game": "Red",
+    "id": "0023",
+    "source_id": "ID0023",
+    "track_no": 41,
+    "titles": {
+      "ja": "天空の塔 最上階",
+      "en": "Sky Tower Summit"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔 最上階",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0023",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0032",
+    "source_id": "ID0032",
+    "track_no": 42,
+    "titles": {
+      "ja": "レックウザとの戦い",
+      "en": "Versus Legendary"
+    },
+    "optional_unused": false,
+    "original_ja": "レックウザとの戦い",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0032",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0041",
+    "source_id": "ID0041",
+    "track_no": 43,
+    "titles": {
+      "ja": "戦いが終わって",
+      "en": "（未確定）"
+    },
+    "optional_unused": false,
+    "original_ja": "戦いが終わって",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0041",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0042",
+    "source_id": "ID0042",
+    "track_no": 44,
+    "titles": {
+      "ja": "ずっと忘れない",
+      "en": "Farewell"
+    },
+    "optional_unused": false,
+    "original_ja": "ずっと忘れない",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0042",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0044",
+    "source_id": "ID0044",
+    "track_no": 45,
+    "titles": {
+      "ja": "エンディング",
+      "en": "Staff Roll"
+    },
+    "optional_unused": false,
+    "original_ja": "エンディング",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0044",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0045",
+    "source_id": "ID0045",
+    "track_no": 46,
+    "titles": {
+      "ja": "エピローグ",
+      "en": "Time of Reunion"
+    },
+    "optional_unused": false,
+    "original_ja": "エピローグ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0045",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0021",
+    "source_id": "ID0021",
+    "track_no": 47,
+    "titles": {
+      "ja": "未知の探検",
+      "en": "Stormy Sea"
+    },
+    "optional_unused": false,
+    "original_ja": "未知の探検",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0021",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0013",
+    "source_id": "ID0013",
+    "track_no": 48,
+    "titles": {
+      "ja": "新たなる冒険",
+      "en": "Buried Relic"
+    },
+    "optional_unused": false,
+    "original_ja": "新たなる冒険",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0013",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0107",
+    "source_id": "ID0107",
+    "track_no": 49,
+    "titles": {
+      "ja": "ともだちエリア そうげん",
+      "en": "Friend Area ~ Field"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア そうげん",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0107",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0003",
+    "source_id": "ID0003",
+    "track_no": 50,
+    "titles": {
+      "ja": "ともだちエリア どうくつ",
+      "en": "Friend Area ~ Caves"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア どうくつ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0003",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0016",
+    "source_id": "ID0016",
+    "track_no": 51,
+    "titles": {
+      "ja": "ともだちエリア いけ",
+      "en": "Friend Area ~ Pond"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア いけ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0016",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0116",
+    "source_id": "ID0116",
+    "track_no": 52,
+    "titles": {
+      "ja": "ともだちエリア さばく",
+      "en": "Friend Area ~ Wilds"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア さばく",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0116",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0121",
+    "source_id": "ID0121",
+    "track_no": 53,
+    "titles": {
+      "ja": "ともだちエリア もり",
+      "en": "Friend Area ~ Forest"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア もり",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0121",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0106",
+    "source_id": "ID0106",
+    "track_no": 54,
+    "titles": {
+      "ja": "ともだちエリア うみ",
+      "en": "Friend Area ~ Oceanic"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア うみ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0106",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0105",
+    "source_id": "ID0105",
+    "track_no": 55,
+    "titles": {
+      "ja": "ともだちエリア やま",
+      "en": "Friend Area ~ Steppe"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア やま",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0105",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0002",
+    "source_id": "ID0002",
+    "track_no": 56,
+    "titles": {
+      "ja": "ともだちエリア ぬま",
+      "en": "Friend Area ~ Swamp"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア ぬま",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0002",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0112",
+    "source_id": "ID0112",
+    "track_no": 57,
+    "titles": {
+      "ja": "ともだちエリア はいきょ",
+      "en": "Friend Area ~ Lab"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア はいきょ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0112",
+    "review_status": "変更"
+  },
+  {
+    "game": "Red",
+    "id": "0100",
+    "source_id": "ID0100",
+    "track_no": 58,
+    "titles": {
+      "ja": "ずっこけ（未使用）",
+      "en": "Unused 1"
+    },
+    "optional_unused": true,
+    "original_ja": "ずっこけ（未使用）",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0100",
+    "review_status": "未使用"
+  },
+  {
+    "game": "Red",
+    "id": "0109",
+    "source_id": "ID0109",
+    "track_no": 59,
+    "titles": {
+      "ja": "トレーニング（未使用）",
+      "en": "Unused 2"
+    },
+    "optional_unused": true,
+    "original_ja": "トレーニング（未使用）",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0109",
+    "review_status": "未使用"
+  },
+  {
+    "game": "Blue",
+    "id": "0040",
+    "source_id": "sound:0040",
+    "track_no": 1,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ イントロ",
+      "en": "Opening"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ イントロ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0040",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0043",
+    "source_id": "sound:0043",
+    "track_no": 2,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ",
+      "en": "Pokémon Rescue Team Theme"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0043",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0008",
+    "source_id": "sound:0008",
+    "track_no": 3,
+    "titles": {
+      "ja": "トップメニュー",
+      "en": "Top Menu"
+    },
+    "optional_unused": false,
+    "original_ja": "トップメニュー",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0008",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0012",
+    "source_id": "sound:0012",
+    "track_no": 4,
+    "titles": {
+      "ja": "ようこそ！ ポケモン達の世界へ！",
+      "en": "Welcome! To the World of Pokémon!"
+    },
+    "optional_unused": false,
+    "original_ja": "ようこそ！ ポケモン達の世界へ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0012",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0101",
+    "source_id": "sound:0101",
+    "track_no": 5,
+    "titles": {
+      "ja": "ほのぼの",
+      "en": "Meeting with a Partner"
+    },
+    "optional_unused": false,
+    "original_ja": "ほのぼの",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0101",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0010",
+    "source_id": "sound:0010",
+    "track_no": 6,
+    "titles": {
+      "ja": "大変だ！",
+      "en": "There's Trouble!"
+    },
+    "optional_unused": false,
+    "original_ja": "大変だ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0010",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0125",
+    "source_id": "sound:0125",
+    "track_no": 7,
+    "titles": {
+      "ja": "小さな森",
+      "en": "Tiny Woods"
+    },
+    "optional_unused": false,
+    "original_ja": "小さな森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0125",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0114",
+    "source_id": "sound:0114",
+    "track_no": 8,
+    "titles": {
+      "ja": "奥底にひそむもの",
+      "en": "In the Depths of the Pit"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0103",
+    "source_id": "sound:0103",
+    "track_no": 9,
+    "titles": {
+      "ja": "救助成功！",
+      "en": "Job Clear!"
+    },
+    "optional_unused": false,
+    "original_ja": "救助成功！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0103",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0001",
+    "source_id": "sound:0001",
+    "track_no": 10,
+    "titles": {
+      "ja": "救助基地にて",
+      "en": "At The Rescue Base"
+    },
+    "optional_unused": false,
+    "original_ja": "救助基地にて",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0001",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0014",
+    "source_id": "sound:0014",
+    "track_no": 11,
+    "titles": {
+      "ja": "電磁波の洞窟",
+      "en": "Thunderwave Cave"
+    },
+    "optional_unused": false,
+    "original_ja": "電磁波の洞窟",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0014",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0007",
+    "source_id": "sound:0007",
+    "track_no": 12,
+    "titles": {
+      "ja": "ポケモンひろば",
+      "en": "Pokémon Square"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモンひろば",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0007",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0004",
+    "source_id": "sound:0004",
+    "track_no": 13,
+    "titles": {
+      "ja": "夢の中",
+      "en": "Voice in the Midst of a Dream"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0004",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0120",
+    "source_id": "sound:0120",
+    "track_no": 14,
+    "titles": {
+      "ja": "ハガネ山",
+      "en": "Mt. Steel"
+    },
+    "optional_unused": false,
+    "original_ja": "ハガネ山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0120",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0011",
+    "source_id": "sound:0011",
+    "track_no": 15,
+    "titles": {
+      "ja": "ボスバトル！",
+      "en": "Boss Battle!"
+    },
+    "optional_unused": false,
+    "original_ja": "ボスバトル！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0011",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0110",
+    "source_id": "sound:0110",
+    "track_no": 16,
+    "titles": {
+      "ja": "マクノシタ訓練所",
+      "en": "Makuhita Dojo"
+    },
+    "optional_unused": false,
+    "original_ja": "マクノシタ訓練所",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0110",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0015",
+    "source_id": "sound:0015",
+    "track_no": 17,
+    "titles": {
+      "ja": "怪しい森",
+      "en": "Sinister Woods"
+    },
+    "optional_unused": false,
+    "original_ja": "怪しい森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0015",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0113",
+    "source_id": "sound:0113",
+    "track_no": 18,
+    "titles": {
+      "ja": "沈黙の谷",
+      "en": "Silent Chasm"
+    },
+    "optional_unused": false,
+    "original_ja": "沈黙の谷",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0113",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0009",
+    "source_id": "sound:0009",
+    "track_no": 19,
+    "titles": {
+      "ja": "せまるきょうふ",
+      "en": "Rising Fear"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0111",
+    "source_id": "sound:0111",
+    "track_no": 20,
+    "titles": {
+      "ja": "ライメイの山",
+      "en": "Mt. Thunder"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0111",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0126",
+    "source_id": "sound:0126",
+    "track_no": 21,
+    "titles": {
+      "ja": "ライメイの山 山頂",
+      "en": "Mt. Thunder Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山 山頂",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0126",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0020",
+    "source_id": "sound:0020",
+    "track_no": 22,
+    "titles": {
+      "ja": "大いなる峡谷",
+      "en": "Great Canyon"
+    },
+    "optional_unused": false,
+    "original_ja": "大いなる峡谷",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0020",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0006",
+    "source_id": "sound:0006",
+    "track_no": 23,
+    "titles": {
+      "ja": "キュウコン伝説",
+      "en": "The Legend of Ninetales"
+    },
+    "optional_unused": false,
+    "original_ja": "キュウコン伝説",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0006",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0024",
+    "source_id": "sound:0024",
+    "track_no": 24,
+    "titles": {
+      "ja": "逃亡の旅",
+      "en": "The Escape"
+    },
+    "optional_unused": false,
+    "original_ja": "逃亡の旅",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0024",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0102",
+    "source_id": "sound:0102",
+    "track_no": 25,
+    "titles": {
+      "ja": "群青の洞窟",
+      "en": "Lapis Cave"
+    },
+    "optional_unused": false,
+    "original_ja": "群青の洞窟",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0102",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0025",
+    "source_id": "sound:0025",
+    "track_no": 26,
+    "titles": {
+      "ja": "炎の山",
+      "en": "Mt. Blaze"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0025",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0033",
+    "source_id": "sound:0033",
+    "track_no": 27,
+    "titles": {
+      "ja": "炎の山 山頂",
+      "en": "Mt. Blaze Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山 山頂",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0033",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0017",
+    "source_id": "sound:0017",
+    "track_no": 28,
+    "titles": {
+      "ja": "カクレオンの商店",
+      "en": "Kecleon Shop"
+    },
+    "optional_unused": false,
+    "original_ja": "カクレオンの商店",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0017",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0018",
+    "source_id": "sound:0018",
+    "track_no": 29,
+    "titles": {
+      "ja": "みんな　つかまえて～！",
+      "en": "It's a Thief!"
+    },
+    "optional_unused": false,
+    "original_ja": "みんな　つかまえて～！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0018",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0036",
+    "source_id": "sound:0036",
+    "track_no": 30,
+    "titles": {
+      "ja": "氷雪の地へ",
+      "en": "At the Snowy Mountain"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の地へ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0036",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0104",
+    "source_id": "sound:0104",
+    "track_no": 31,
+    "titles": {
+      "ja": "樹氷の森",
+      "en": "Frosty Forest"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0104",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0039",
+    "source_id": "sound:0039",
+    "track_no": 32,
+    "titles": {
+      "ja": "樹氷の森 奥地",
+      "en": "Frosty Grotto"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森 奥地",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0039",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0005",
+    "source_id": "sound:0005",
+    "track_no": 33,
+    "titles": {
+      "ja": "夢の中のサーナイト",
+      "en": "Gardevoir Inside of a Dream"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中のサーナイト",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0005",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0115",
+    "source_id": "sound:0115",
+    "track_no": 34,
+    "titles": {
+      "ja": "氷雪の霊峰",
+      "en": "Mt. Freeze"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0115",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0123",
+    "source_id": "sound:0123",
+    "track_no": 35,
+    "titles": {
+      "ja": "氷雪の霊峰 奥地",
+      "en": "Mt. Freeze Peak"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰 奥地",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0123",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0128",
+    "source_id": "sound:0128",
+    "track_no": 36,
+    "titles": {
+      "ja": "モンスターハウスだ！",
+      "en": "It's a Monster House!"
+    },
+    "optional_unused": false,
+    "original_ja": "モンスターハウスだ！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0128",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0108",
+    "source_id": "sound:0108",
+    "track_no": 37,
+    "titles": {
+      "ja": "マグマの地底",
+      "en": "Magma Cavern"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0108",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0124",
+    "source_id": "sound:0124",
+    "track_no": 38,
+    "titles": {
+      "ja": "マグマの地底 最下層",
+      "en": "Magma Cavern Pit"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底 最下層",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0124",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0019",
+    "source_id": "sound:0019",
+    "track_no": 39,
+    "titles": {
+      "ja": "巨星接近！",
+      "en": "World Calamity"
+    },
+    "optional_unused": false,
+    "original_ja": "巨星接近！",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0019",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0022",
+    "source_id": "sound:0022",
+    "track_no": 40,
+    "titles": {
+      "ja": "天空の塔",
+      "en": "Sky Tower"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0022",
+    "review_status": "OK"
+  },
+  {
+    "game": "Blue",
+    "id": "0023",
+    "source_id": "sound:0023",
+    "track_no": 41,
+    "titles": {
+      "ja": "天空の塔 最上階",
+      "en": "Sky Tower Summit"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔 最上階",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0023",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0032",
+    "source_id": "sound:0032",
+    "track_no": 42,
+    "titles": {
+      "ja": "レックウザとの戦い",
+      "en": "Battle with Rayquaza"
+    },
+    "optional_unused": false,
+    "original_ja": "レックウザとの戦い",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0032",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0041",
+    "source_id": "sound:0041",
+    "track_no": 43,
+    "titles": {
+      "ja": "戦いが終わって",
+      "en": "Protected World Peace"
+    },
+    "optional_unused": false,
+    "original_ja": "戦いが終わって",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0041",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0042",
+    "source_id": "sound:0042",
+    "track_no": 44,
+    "titles": {
+      "ja": "ずっと忘れない",
+      "en": "Time for Farewell..."
+    },
+    "optional_unused": false,
+    "original_ja": "ずっと忘れない",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0042",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0044",
+    "source_id": "sound:0044",
+    "track_no": 45,
+    "titles": {
+      "ja": "エンディング",
+      "en": "Ending"
+    },
+    "optional_unused": false,
+    "original_ja": "エンディング",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0044",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0045",
+    "source_id": "sound:0045",
+    "track_no": 46,
+    "titles": {
+      "ja": "エピローグ",
+      "en": "Epilogue"
+    },
+    "optional_unused": false,
+    "original_ja": "エピローグ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0045",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0021",
+    "source_id": "sound:0021",
+    "track_no": 47,
+    "titles": {
+      "ja": "未知の探検",
+      "en": "Stormy Sea"
+    },
+    "optional_unused": false,
+    "original_ja": "未知の探検",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0021",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0013",
+    "source_id": "sound:0013",
+    "track_no": 48,
+    "titles": {
+      "ja": "新たなる冒険",
+      "en": "A New Adventure"
+    },
+    "optional_unused": false,
+    "original_ja": "新たなる冒険",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0013",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0107",
+    "source_id": "sound:0107",
+    "track_no": 49,
+    "titles": {
+      "ja": "ともだちエリア そうげん",
+      "en": "Friend Area - Grasslands"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア そうげん",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0107",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0003",
+    "source_id": "sound:0003",
+    "track_no": 50,
+    "titles": {
+      "ja": "ともだちエリア どうくつ",
+      "en": "Friend Area - Cave"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア どうくつ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0003",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0016",
+    "source_id": "sound:0016",
+    "track_no": 51,
+    "titles": {
+      "ja": "ともだちエリア いけ",
+      "en": "Friend Area - Pond"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア いけ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0016",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0116",
+    "source_id": "sound:0116",
+    "track_no": 52,
+    "titles": {
+      "ja": "ともだちエリア さばく",
+      "en": "Friend Area - Wilds"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア さばく",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0116",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0121",
+    "source_id": "sound:0121",
+    "track_no": 53,
+    "titles": {
+      "ja": "ともだちエリア もり",
+      "en": "Friend Area - Forest"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア もり",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0121",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0106",
+    "source_id": "sound:0106",
+    "track_no": 54,
+    "titles": {
+      "ja": "ともだちエリア うみ",
+      "en": "Friend Area - Ocean"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア うみ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0106",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0105",
+    "source_id": "sound:0105",
+    "track_no": 55,
+    "titles": {
+      "ja": "ともだちエリア やま",
+      "en": "Friend Area - Steppe"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア やま",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0105",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0002",
+    "source_id": "sound:0002",
+    "track_no": 56,
+    "titles": {
+      "ja": "ともだちエリア ぬま",
+      "en": "Friend Area - Swamp"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア ぬま",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0002",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0112",
+    "source_id": "sound:0112",
+    "track_no": 57,
+    "titles": {
+      "ja": "ともだちエリア はいきょ",
+      "en": "Friend Area - Lab"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア はいきょ",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0112",
+    "review_status": "変更"
+  },
+  {
+    "game": "Blue",
+    "id": "0100",
+    "source_id": "sound:0100",
+    "track_no": 58,
+    "titles": {
+      "ja": "ずっこけ（未使用）",
+      "en": "Goofy (Unused)"
+    },
+    "optional_unused": true,
+    "original_ja": "ずっこけ（未使用）",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0100",
+    "review_status": "未使用"
+  },
+  {
+    "game": "Blue",
+    "id": "0109",
+    "source_id": "sound:0109",
+    "track_no": 59,
+    "titles": {
+      "ja": "トレーニング（未使用）",
+      "en": "Training (Unused)"
+    },
+    "optional_unused": true,
+    "original_ja": "トレーニング（未使用）",
+    "authority": {
+      "ja": "user_confirmed",
+      "en": "estimated"
+    },
+    "reference_blue_id": "0109",
+    "review_status": "未使用"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_TITLE_01",
+    "source_id": "BGM_SYS_TITLE_01",
+    "track_no": 1,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ イントロ",
+      "ja-kana": "ポケモンきゅうじょたいのテーマ イントロ",
+      "en": "Pokémon Rescue Team Theme (Intro)",
+      "fr": "Thème de l'équipe de secours Pokémon (intro)",
+      "it": "Tema della squadra di soccorso Pokémon (intro)",
+      "de": "Thema des Pokémon-Retterteams – Intro",
+      "es": "Tema del equipo de rescate Pokémon (introducción)"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ イントロ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0040",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_TITLE_02",
+    "source_id": "BGM_SYS_TITLE_02",
+    "track_no": 2,
+    "titles": {
+      "ja": "ポケモン救助隊のテーマ",
+      "ja-kana": "ポケモンきゅうじょたいのテーマ",
+      "en": "Pokémon Rescue Team Theme",
+      "fr": "Thème de l'équipe de secours Pokémon",
+      "it": "Tema della squadra di soccorso Pokémon",
+      "de": "Thema des Pokémon-Retterteams",
+      "es": "Tema del equipo de rescate Pokémon"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモン救助隊のテーマ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0043",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_HOME_SHINKA",
+    "source_id": "BGM_CAMP_HOME_SHINKA",
+    "track_no": 3,
+    "titles": {
+      "ja": "トップメニュー",
+      "ja-kana": "トップメニュー",
+      "en": "Main Menu",
+      "fr": "Menu principal",
+      "it": "Menu principale",
+      "de": "Hauptmenü",
+      "es": "Menú principal"
+    },
+    "optional_unused": false,
+    "original_ja": "トップメニュー",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0008",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_YUME",
+    "source_id": "BGM_EVE_YUME",
+    "track_no": 4,
+    "titles": {
+      "ja": "ようこそ！ ポケモン達の世界へ！",
+      "ja-kana": "ようこそ！ ポケモンたちのせかいへ！",
+      "en": "Welcome to the World of Pokémon!",
+      "fr": "Bienvenue dans le monde des Pokémon !",
+      "it": "Benvenuto nel mondo dei Pokémon!",
+      "de": "Willkommen in der Welt der Pokémon!",
+      "es": "¡Te damos la bienvenida al mundo de los Pokémon!"
+    },
+    "optional_unused": false,
+    "original_ja": "ようこそ！ ポケモン達の世界へ！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0012",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_CALMLY",
+    "source_id": "BGM_EVE_CALMLY",
+    "track_no": 5,
+    "titles": {
+      "ja": "ほのぼの",
+      "ja-kana": "ほのぼの",
+      "en": "Calmly",
+      "fr": "Un moment paisible",
+      "it": "Serenità",
+      "de": "Unbeschwert",
+      "es": "Con calma"
+    },
+    "optional_unused": false,
+    "original_ja": "ほのぼの",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0101",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_TENSION",
+    "source_id": "BGM_EVE_TENSION",
+    "track_no": 6,
+    "titles": {
+      "ja": "大変だ！",
+      "ja-kana": "たいへんだ！",
+      "en": "It's a Disaster!",
+      "fr": "C'est terrible !",
+      "it": "Che disastro!",
+      "de": "Oh nein!",
+      "es": "¡Esto es terrible!"
+    },
+    "optional_unused": false,
+    "original_ja": "大変だ！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0010",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_CHIISANAMORI_01",
+    "source_id": "BGM_DUN_CHIISANAMORI_01",
+    "track_no": 7,
+    "titles": {
+      "ja": "小さな森",
+      "ja-kana": "ちいさなもり",
+      "en": "Tiny Woods",
+      "fr": "Petit Bois",
+      "it": "Bosco Fiorito",
+      "de": "Kleinhain",
+      "es": "Arboleda Chica"
+    },
+    "optional_unused": false,
+    "original_ja": "小さな森",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0125",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_EVENTFLOOR_01",
+    "source_id": "BGM_DUN_EVENTFLOOR_01",
+    "track_no": 8,
+    "titles": {
+      "ja": "奥底に潜むもの",
+      "ja-kana": "おくそこにひそむもの",
+      "en": "In the Depths of the Pit",
+      "fr": "Ce qui rôde dans les profondeurs",
+      "it": "Qualcosa si cela nelle profondità",
+      "de": "Was in der Tiefe lauert",
+      "es": "Lo que acecha en las profundidades"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_EVENTFLOOR_01_B",
+    "source_id": "BGM_DUN_EVENTFLOOR_01_B",
+    "track_no": 9,
+    "titles": {
+      "ja": "奥底に潜むもの 2",
+      "ja-kana": "おくそこにひそむもの 2",
+      "en": "In the Depths of the Pit 2",
+      "fr": "Ce qui rôde dans les profondeurs 2",
+      "it": "Qualcosa si cela nelle profondità 2",
+      "de": "Was in der Tiefe lauert 2",
+      "es": "Lo que acecha en las profundidades 2"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの 2",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_EVENTFLOOR_01_C",
+    "source_id": "BGM_DUN_EVENTFLOOR_01_C",
+    "track_no": 10,
+    "titles": {
+      "ja": "奥底に潜むもの 3",
+      "ja-kana": "おくそこにひそむもの 3",
+      "en": "In the Depths of the Pit 3",
+      "fr": "Ce qui rôde dans les profondeurs 3",
+      "it": "Qualcosa si cela nelle profondità 3",
+      "de": "Was in der Tiefe lauert 3",
+      "es": "Lo que acecha en las profundidades 3"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの 3",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_EVENTFLOOR_01_D",
+    "source_id": "BGM_DUN_EVENTFLOOR_01_D",
+    "track_no": 11,
+    "titles": {
+      "ja": "奥底に潜むもの 4",
+      "ja-kana": "おくそこにひそむもの 4",
+      "en": "In the Depths of the Pit 4",
+      "fr": "Ce qui rôde dans les profondeurs 4",
+      "it": "Qualcosa si cela nelle profondità 4",
+      "de": "Was in der Tiefe lauert 4",
+      "es": "Lo que acecha en las profundidades 4"
+    },
+    "optional_unused": false,
+    "original_ja": "奥底にひそむもの 4",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0114",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_CLEARED",
+    "source_id": "BGM_EVE_CLEARED",
+    "track_no": 12,
+    "titles": {
+      "ja": "救助成功！",
+      "ja-kana": "きゅうじょせいこう！",
+      "en": "A Successful Rescue!",
+      "fr": "Sauvetage réussi !",
+      "it": "Soccorso riuscito!",
+      "de": "Rettung abgeschlossen!",
+      "es": "¡Rescate completado!"
+    },
+    "optional_unused": false,
+    "original_ja": "救助成功！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0103",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_HOME01",
+    "source_id": "BGM_CAMP_HOME01",
+    "track_no": 13,
+    "titles": {
+      "ja": "救助基地にて",
+      "ja-kana": "きゅうじょきちにて",
+      "en": "At the Rescue Base",
+      "fr": "À la base de l'équipe de secours",
+      "it": "Al Quartier Generale",
+      "de": "In der Retterteam-Basis",
+      "es": "En la base del equipo de rescate"
+    },
+    "optional_unused": false,
+    "original_ja": "救助基地にて",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0001",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_DENJIHA_01",
+    "source_id": "BGM_DUN_DENJIHA_01",
+    "track_no": 14,
+    "titles": {
+      "ja": "電磁波の洞窟",
+      "ja-kana": "でんじはのどうくつ",
+      "en": "Thunderwave Cave",
+      "fr": "Grotte Éclair",
+      "it": "Grotta Tuononda",
+      "de": "Donnerhallhöhle",
+      "es": "Mina Onda Trueno"
+    },
+    "optional_unused": false,
+    "original_ja": "電磁波の洞窟",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0014",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_HIROBA",
+    "source_id": "BGM_CAMP_HIROBA",
+    "track_no": 15,
+    "titles": {
+      "ja": "ポケモン広場",
+      "ja-kana": "ポケモンひろば",
+      "en": "Pokémon Square",
+      "fr": "Place Pokémon",
+      "it": "Piazza Pokémon",
+      "de": "Pokémon-Platz",
+      "es": "Plaza Pokémon"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモンひろば",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0007",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_HIROBA_INTROCUT",
+    "source_id": "BGM_CAMP_HIROBA_INTROCUT",
+    "track_no": 16,
+    "titles": {
+      "ja": "ポケモン広場（短縮版）",
+      "ja-kana": "ポケモンひろば（たんしゅくばん）",
+      "en": "Pokémon Square (Intro Cut)",
+      "fr": "Place Pokémon (version courte)",
+      "it": "Piazza Pokémon (versione breve)",
+      "de": "Pokémon-Platz (Kurzfassung)",
+      "es": "Plaza Pokémon (versión corta)"
+    },
+    "optional_unused": false,
+    "original_ja": "ポケモンひろば（短縮版）",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0007",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_DREAM_01",
+    "source_id": "BGM_EVE_DREAM_01",
+    "track_no": 17,
+    "titles": {
+      "ja": "夢の中",
+      "ja-kana": "ゆめのなか",
+      "en": "In a Dream",
+      "fr": "Dans un rêve",
+      "it": "Nel sogno",
+      "de": "Im Traum",
+      "es": "En un sueño"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0004",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_NAZO",
+    "source_id": "BGM_EVE_NAZO",
+    "track_no": 18,
+    "titles": {
+      "ja": "謎……",
+      "ja-kana": "なぞ……",
+      "en": "Puzzling...",
+      "fr": "Un mystère…",
+      "it": "Un mistero...",
+      "de": "Ein Rätsel …",
+      "es": "Un misterio..."
+    },
+    "optional_unused": false,
+    "original_ja": "なぞ……",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_HAGANE_01",
+    "source_id": "BGM_DUN_HAGANE_01",
+    "track_no": 19,
+    "titles": {
+      "ja": "鋼山",
+      "ja-kana": "ハガネやま",
+      "en": "Mt. Steel",
+      "fr": "Mont Acier",
+      "it": "Monte Acciaio",
+      "de": "Stahlberg",
+      "es": "Monte Acero"
+    },
+    "optional_unused": false,
+    "original_ja": "ハガネ山",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0120",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_BOSS01",
+    "source_id": "BGM_EVE_BOSS01",
+    "track_no": 20,
+    "titles": {
+      "ja": "ボスバトル！",
+      "ja-kana": "ボスバトル！",
+      "en": "Boss Battle!",
+      "fr": "Combat contre le boss !",
+      "it": "Battaglia contro il boss!",
+      "de": "Bosskampf!",
+      "es": "¡Combate contra el jefe!"
+    },
+    "optional_unused": false,
+    "original_ja": "ボスバトル！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0011",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_TUTORIAL_01",
+    "source_id": "BGM_DUN_TUTORIAL_01",
+    "track_no": 21,
+    "titles": {
+      "ja": "マクノシタ訓練所",
+      "ja-kana": "マクノシタくんれんじょ",
+      "en": "Makuhita Dojo",
+      "fr": "Dojo Makuhita",
+      "it": "Dojo Makuhita",
+      "de": "Makuhita-Dojo",
+      "es": "Dojo Makuhita"
+    },
+    "optional_unused": false,
+    "original_ja": "マクノシタ訓練所",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0110",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_AYASHIIMORI_01",
+    "source_id": "BGM_DUN_AYASHIIMORI_01",
+    "track_no": 22,
+    "titles": {
+      "ja": "怪しい森",
+      "ja-kana": "あやしいもり",
+      "en": "Sinister Woods",
+      "fr": "Bois Sinistre",
+      "it": "Bosco Oscuro",
+      "de": "Finsterforst",
+      "es": "Bosque Tétrico"
+    },
+    "optional_unused": false,
+    "original_ja": "怪しい森",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0015",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_CHINMOKU_01",
+    "source_id": "BGM_DUN_CHINMOKU_01",
+    "track_no": 23,
+    "titles": {
+      "ja": "沈黙の谷",
+      "ja-kana": "ちんもくのたに",
+      "en": "Silent Chasm",
+      "fr": "Val Silencieux",
+      "it": "Abisso Silente",
+      "de": "Stillklamm",
+      "es": "Sima Silenciosa"
+    },
+    "optional_unused": false,
+    "original_ja": "沈黙の谷",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0113",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_FEAR",
+    "source_id": "BGM_EVE_FEAR",
+    "track_no": 24,
+    "titles": {
+      "ja": "迫る恐怖",
+      "ja-kana": "せまるきょうふ",
+      "en": "Rising Fear",
+      "fr": "L'effroi approche",
+      "it": "La paura incombe",
+      "de": "Aufkommende Furcht",
+      "es": "El miedo se acerca"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_FEAR_B",
+    "source_id": "BGM_EVE_FEAR_B",
+    "track_no": 25,
+    "titles": {
+      "ja": "迫る恐怖 2",
+      "ja-kana": "せまるきょうふ 2",
+      "en": "Rising Fear 2",
+      "fr": "L'effroi approche 2",
+      "it": "La paura incombe 2",
+      "de": "Aufkommende Furcht 2",
+      "es": "El miedo se acerca 2"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ 2",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_FEAR_C",
+    "source_id": "BGM_EVE_FEAR_C",
+    "track_no": 26,
+    "titles": {
+      "ja": "迫る恐怖 3",
+      "ja-kana": "せまるきょうふ 3",
+      "en": "Rising Fear 3",
+      "fr": "L'effroi approche 3",
+      "it": "La paura incombe 3",
+      "de": "Aufkommende Furcht 3",
+      "es": "El miedo se acerca 3"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ 3",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_FEAR_D",
+    "source_id": "BGM_EVE_FEAR_D",
+    "track_no": 27,
+    "titles": {
+      "ja": "迫る恐怖 4",
+      "ja-kana": "せまるきょうふ 4",
+      "en": "Rising Fear 4",
+      "fr": "L'effroi approche 4",
+      "it": "La paura incombe 4",
+      "de": "Aufkommende Furcht 4",
+      "es": "El miedo se acerca 4"
+    },
+    "optional_unused": false,
+    "original_ja": "せまるきょうふ 4",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0009",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_RAIMEI_01",
+    "source_id": "BGM_DUN_RAIMEI_01",
+    "track_no": 28,
+    "titles": {
+      "ja": "雷鳴の山",
+      "ja-kana": "ライメイのやま",
+      "en": "Mt. Thunder",
+      "fr": "Mont Foudre",
+      "it": "Monte Tuono",
+      "de": "Donnerberg",
+      "es": "Monte Trueno"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0111",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_RAIMEI_02",
+    "source_id": "BGM_DUN_RAIMEI_02",
+    "track_no": 29,
+    "titles": {
+      "ja": "雷鳴の山 山頂",
+      "ja-kana": "ライメイのやま さんちょう",
+      "en": "Mt. Thunder Peak",
+      "fr": "Mont Foudre - Sommet",
+      "it": "Vetta Tuono",
+      "de": "Donnerberggipfel",
+      "es": "Pico Trueno"
+    },
+    "optional_unused": false,
+    "original_ja": "ライメイの山 山頂",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0126",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_KYOUKOKU_01",
+    "source_id": "BGM_DUN_KYOUKOKU_01",
+    "track_no": 30,
+    "titles": {
+      "ja": "大いなる峡谷",
+      "ja-kana": "おおいなるきょうこく",
+      "en": "Great Canyon",
+      "fr": "Grand Ravin",
+      "it": "Canyon Maestoso",
+      "de": "Riesenschlucht",
+      "es": "Gran Cañón"
+    },
+    "optional_unused": false,
+    "original_ja": "大いなる峡谷",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0020",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_LEGEND",
+    "source_id": "BGM_EVE_LEGEND",
+    "track_no": 31,
+    "titles": {
+      "ja": "キュウコン伝説",
+      "ja-kana": "キュウコンでんせつ",
+      "en": "The Legend of Ninetales",
+      "fr": "La légende de Feunard",
+      "it": "La leggenda di Ninetales",
+      "de": "Die Legende von Vulnona",
+      "es": "La leyenda de Ninetales"
+    },
+    "optional_unused": false,
+    "original_ja": "キュウコン伝説",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0006",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_MOMENT",
+    "source_id": "BGM_EVE_MOMENT",
+    "track_no": 32,
+    "titles": {
+      "ja": "もう迷わない",
+      "ja-kana": "もうまよわない",
+      "en": "No More Doubt",
+      "fr": "Plus aucun doute",
+      "it": "Non ho più dubbi",
+      "de": "Keine Zweifel mehr",
+      "es": "Ya no dudo"
+    },
+    "optional_unused": false,
+    "original_ja": "もう迷わない",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_ESCAPE_01",
+    "source_id": "BGM_EVE_ESCAPE_01",
+    "track_no": 33,
+    "titles": {
+      "ja": "逃亡の旅",
+      "ja-kana": "とうぼうのたび",
+      "en": "The Escape",
+      "fr": "La fuite",
+      "it": "Viaggio in fuga",
+      "de": "Auf der Flucht",
+      "es": "La huida"
+    },
+    "optional_unused": false,
+    "original_ja": "逃亡の旅",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0024",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_GUNJYOU_01",
+    "source_id": "BGM_DUN_GUNJYOU_01",
+    "track_no": 34,
+    "titles": {
+      "ja": "群青の洞窟",
+      "ja-kana": "ぐんじょうのどうくつ",
+      "en": "Lapis Cave",
+      "fr": "Grotte Lapis",
+      "it": "Grotta Turchina",
+      "de": "Lapishöhle",
+      "es": "Mina Lapislázuli"
+    },
+    "optional_unused": false,
+    "original_ja": "群青の洞窟",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0102",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_CHUKEI",
+    "source_id": "BGM_EVE_CHUKEI",
+    "track_no": 35,
+    "titles": {
+      "ja": "中継地点",
+      "ja-kana": "ちゅうけいちてん",
+      "en": "Intermediate Point",
+      "fr": "Point de relais",
+      "it": "Punto di sosta",
+      "de": "Zwischenstation",
+      "es": "Punto de descanso"
+    },
+    "optional_unused": false,
+    "original_ja": "中継地点",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_HONOO_01",
+    "source_id": "BGM_DUN_HONOO_01",
+    "track_no": 36,
+    "titles": {
+      "ja": "炎の山",
+      "ja-kana": "ほのおのやま",
+      "en": "Mt. Blaze",
+      "fr": "Mont Ardent",
+      "it": "Monte Vampa",
+      "de": "Feuerberg",
+      "es": "Monte Ígneo"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0025",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_HONOO_02",
+    "source_id": "BGM_DUN_HONOO_02",
+    "track_no": 37,
+    "titles": {
+      "ja": "炎の山 山頂",
+      "ja-kana": "ほのおのやま さんちょう",
+      "en": "Mt. Blaze Peak",
+      "fr": "Mont Ardent - Sommet",
+      "it": "Vetta Vampa",
+      "de": "Feuerberggipfel",
+      "es": "Pico Ígneo"
+    },
+    "optional_unused": false,
+    "original_ja": "炎の山 山頂",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0033",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_SHOP",
+    "source_id": "BGM_SYS_SHOP",
+    "track_no": 38,
+    "titles": {
+      "ja": "カクレオンの商店",
+      "ja-kana": "カクレオンのしょうてん",
+      "en": "Kecleon Shop",
+      "fr": "Magasin Kecleon",
+      "it": "Magazzini Kecleon",
+      "de": "Kecleon-Laden",
+      "es": "Tienda de Kecleon"
+    },
+    "optional_unused": false,
+    "original_ja": "カクレオンの商店",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0017",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_STEAL",
+    "source_id": "BGM_SYS_STEAL",
+    "track_no": 39,
+    "titles": {
+      "ja": "みんな　捕まえて～！",
+      "ja-kana": "みんな　つかまえて～！",
+      "en": "It's a Thief!",
+      "fr": "Au voleur ! Attrapez-le !",
+      "it": "Presto, fermate il ladro!",
+      "de": "Schnappt den Dieb!",
+      "es": "¡Atrapadlo entre todos!"
+    },
+    "optional_unused": false,
+    "original_ja": "みんな　つかまえて～！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0018",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_ESCAPE_02",
+    "source_id": "BGM_EVE_ESCAPE_02",
+    "track_no": 40,
+    "titles": {
+      "ja": "氷雪の地へ",
+      "ja-kana": "ひょうせつのちへ",
+      "en": "To the Land of Ice and Snow",
+      "fr": "Vers les terres enneigées",
+      "it": "Verso le terre di ghiaccio e neve",
+      "de": "Ins Land aus Eis und Schnee",
+      "es": "Hacia las tierras de hielo y nieve"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の地へ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0036",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_JUHYOU_01",
+    "source_id": "BGM_DUN_JUHYOU_01",
+    "track_no": 41,
+    "titles": {
+      "ja": "樹氷の森",
+      "ja-kana": "じゅひょうのもり",
+      "en": "Frosty Forest",
+      "fr": "Forêt Givrée",
+      "it": "Foresta Glaciale",
+      "de": "Frostwald",
+      "es": "Bosque Helado"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0104",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_JUHYOU_02",
+    "source_id": "BGM_DUN_JUHYOU_02",
+    "track_no": 42,
+    "titles": {
+      "ja": "樹氷の森 奥地",
+      "ja-kana": "じゅひょうのもり おくち",
+      "en": "Heart of the Frosty Forest",
+      "fr": "Forêt Givrée - Fond",
+      "it": "Altopiano Glaciale",
+      "de": "Frostplateau",
+      "es": "Meseta Helada"
+    },
+    "optional_unused": false,
+    "original_ja": "樹氷の森 奥地",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0039",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_DREAM_02",
+    "source_id": "BGM_EVE_DREAM_02",
+    "track_no": 43,
+    "titles": {
+      "ja": "夢の中のサーナイト",
+      "ja-kana": "ゆめのなかのサーナイト",
+      "en": "Gardevoir in a Dream",
+      "fr": "Gardevoir dans un rêve",
+      "it": "Gardevoir nel sogno",
+      "de": "Guardevoir im Traum",
+      "es": "Gardevoir en sueños"
+    },
+    "optional_unused": false,
+    "original_ja": "夢の中のサーナイト",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0005",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_REIHOU_01",
+    "source_id": "BGM_DUN_REIHOU_01",
+    "track_no": 44,
+    "titles": {
+      "ja": "氷雪の霊峰",
+      "ja-kana": "ひょうせつのれいほう",
+      "en": "Mt. Freeze",
+      "fr": "Mont Glacial",
+      "it": "Monte Surgelo",
+      "de": "Klirrberg",
+      "es": "Monte Escarcha"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0115",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_REIHOU_02",
+    "source_id": "BGM_DUN_REIHOU_02",
+    "track_no": 45,
+    "titles": {
+      "ja": "氷雪の霊峰 奥地",
+      "ja-kana": "ひょうせつのれいほう おくち",
+      "en": "Mt. Freeze Peak",
+      "fr": "Mont Glacial - Sommet",
+      "it": "Vetta Surgelo",
+      "de": "Klirrberggipfel",
+      "es": "Pico Escarcha"
+    },
+    "optional_unused": false,
+    "original_ja": "氷雪の霊峰 奥地",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0123",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_MONSTER",
+    "source_id": "BGM_SYS_MONSTER",
+    "track_no": 46,
+    "titles": {
+      "ja": "モンスターハウスだ！",
+      "ja-kana": "モンスターハウスだ！",
+      "en": "It's a Monster House!",
+      "fr": "Une maison de monstres !",
+      "it": "Un Covo di Pokémon!",
+      "de": "Ein Monster-Raum!",
+      "es": "¡Es un nido de monstruos!"
+    },
+    "optional_unused": false,
+    "original_ja": "モンスターハウスだ！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0128",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_CHITEI_01",
+    "source_id": "BGM_DUN_CHITEI_01",
+    "track_no": 47,
+    "titles": {
+      "ja": "マグマの地底",
+      "ja-kana": "マグマのちてい",
+      "en": "Magma Cavern",
+      "fr": "Mine Magma",
+      "it": "Caverna Magma",
+      "de": "Magmahöhle",
+      "es": "Caverna Magma"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0108",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_CHITEI_02",
+    "source_id": "BGM_DUN_CHITEI_02",
+    "track_no": 48,
+    "titles": {
+      "ja": "マグマの地底 最下層",
+      "ja-kana": "マグマのちてい さいかそう",
+      "en": "Magma Cavern Pit",
+      "fr": "Mine Magma - Fond",
+      "it": "Antro Magma",
+      "de": "Magmahöhlentiefe",
+      "es": "Sima Magma"
+    },
+    "optional_unused": false,
+    "original_ja": "マグマの地底 最下層",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0124",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_DISASTER",
+    "source_id": "BGM_EVE_DISASTER",
+    "track_no": 49,
+    "titles": {
+      "ja": "巨星接近！",
+      "ja-kana": "きょせいせっきん！",
+      "en": "The Meteor Approaches!",
+      "fr": "Un astre géant approche !",
+      "it": "La meteora si avvicina!",
+      "de": "Ein gewaltiger Stern nähert sich!",
+      "es": "¡Se acerca el meteorito!"
+    },
+    "optional_unused": false,
+    "original_ja": "巨星接近！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0019",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_ENV_MYSTIC",
+    "source_id": "BGM_EVE_ENV_MYSTIC",
+    "track_no": 50,
+    "titles": {
+      "ja": "最後の夢",
+      "ja-kana": "さいごのゆめ",
+      "en": "The Final Dream",
+      "fr": "Le dernier rêve",
+      "it": "L'ultimo sogno",
+      "de": "Der letzte Traum",
+      "es": "El último sueño"
+    },
+    "optional_unused": false,
+    "original_ja": "最後の夢",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_TENKUU_01",
+    "source_id": "BGM_DUN_TENKUU_01",
+    "track_no": 51,
+    "titles": {
+      "ja": "天空の塔",
+      "ja-kana": "てんくうのとう",
+      "en": "Sky Tower",
+      "fr": "Tour Céleste",
+      "it": "Torre Celeste",
+      "de": "Himmelsturm",
+      "es": "Torre del Cielo"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0022",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_TENKUU_02",
+    "source_id": "BGM_DUN_TENKUU_02",
+    "track_no": 52,
+    "titles": {
+      "ja": "天空の塔 最上階",
+      "ja-kana": "てんくうのとう さいじょうかい",
+      "en": "Sky Tower Summit",
+      "fr": "Tour Céleste - Sommet",
+      "it": "Vetta Celeste",
+      "de": "Himmelsturmspitze",
+      "es": "Techo del Cielo"
+    },
+    "optional_unused": false,
+    "original_ja": "天空の塔 最上階",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0023",
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_EVENTFLOOR_02",
+    "source_id": "BGM_DUN_EVENTFLOOR_02",
+    "track_no": 53,
+    "titles": {
+      "ja": "レックウザとの対峙",
+      "ja-kana": "レックウザとのたいじ",
+      "en": "Confrontation with Rayquaza",
+      "fr": "Face à Rayquaza",
+      "it": "Faccia a faccia con Rayquaza",
+      "de": "Konfrontation mit Rayquaza",
+      "es": "Frente a Rayquaza"
+    },
+    "optional_unused": false,
+    "original_ja": "レックウザとの対峙",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_BOSS02",
+    "source_id": "BGM_EVE_BOSS02",
+    "track_no": 54,
+    "titles": {
+      "ja": "レックウザとの戦い",
+      "ja-kana": "レックウザとのたたかい",
+      "en": "Battle with Rayquaza",
+      "fr": "Combat contre Rayquaza",
+      "it": "La battaglia contro Rayquaza",
+      "de": "Kampf gegen Rayquaza",
+      "es": "Combate contra Rayquaza"
+    },
+    "optional_unused": false,
+    "original_ja": "レックウザとの戦い",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0032",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_TENKUU_CLEAR",
+    "source_id": "BGM_EVE_TENKUU_CLEAR",
+    "track_no": 55,
+    "titles": {
+      "ja": "巨星の破壊",
+      "ja-kana": "きょせいのはかい",
+      "en": "The Destruction of the Meteor",
+      "fr": "La destruction de l'astre géant",
+      "it": "La distruzione della meteora",
+      "de": "Die Zerstörung des gewaltigen Sterns",
+      "es": "La destrucción del meteorito"
+    },
+    "optional_unused": false,
+    "original_ja": "巨星の破壊",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_ENV_SOUL",
+    "source_id": "BGM_EVE_ENV_SOUL",
+    "track_no": 56,
+    "titles": {
+      "ja": "彷徨う魂",
+      "ja-kana": "さまようたましい",
+      "en": "Wandering Soul",
+      "fr": "Une âme errante",
+      "it": "Anima errante",
+      "de": "Wandernde Seelen",
+      "es": "Alma errante"
+    },
+    "optional_unused": false,
+    "original_ja": "さまよう魂",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_ESCAPE_03",
+    "source_id": "BGM_EVE_ESCAPE_03",
+    "track_no": 57,
+    "titles": {
+      "ja": "世界は救われた！",
+      "ja-kana": "せかいはすくわれた！",
+      "en": "The World Is Saved!",
+      "fr": "Le monde est sauvé !",
+      "it": "Il mondo è salvo!",
+      "de": "Die Welt ist gerettet!",
+      "es": "¡El mundo se ha salvado!"
+    },
+    "optional_unused": false,
+    "original_ja": "世界は救われた！",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_SEPARATION_01",
+    "source_id": "BGM_EVE_SEPARATION_01",
+    "track_no": 58,
+    "titles": {
+      "ja": "戦いが終わって",
+      "ja-kana": "たたかいがおわって",
+      "en": "After the Battle",
+      "fr": "Après le combat",
+      "it": "Dopo la battaglia",
+      "de": "Nach dem Kampf",
+      "es": "Después del combate"
+    },
+    "optional_unused": false,
+    "original_ja": "戦いが終わって",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0041",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_SEPARATION_02",
+    "source_id": "BGM_EVE_SEPARATION_02",
+    "track_no": 59,
+    "titles": {
+      "ja": "ずっと忘れない",
+      "ja-kana": "ずっとわすれない",
+      "en": "You Will Never Forget",
+      "fr": "Je ne t'oublierai jamais",
+      "it": "Non dimenticherò mai",
+      "de": "Ich werde dich nie vergessen",
+      "es": "Nunca lo olvidaré"
+    },
+    "optional_unused": false,
+    "original_ja": "ずっと忘れない",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0042",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_ENDING_01_A2",
+    "source_id": "BGM_SYS_ENDING_01_A2",
+    "track_no": 60,
+    "titles": {
+      "ja": "エンディング イントロ",
+      "ja-kana": "エンディング イントロ",
+      "en": "Ending (Intro)",
+      "fr": "Générique de fin (intro)",
+      "it": "Titoli di coda (intro)",
+      "de": "Abspann – Intro",
+      "es": "Final (introducción)"
+    },
+    "optional_unused": false,
+    "original_ja": "エンディング イントロ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0044",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_ENDING_01_BC",
+    "source_id": "BGM_SYS_ENDING_01_BC",
+    "track_no": 61,
+    "titles": {
+      "ja": "エンディング",
+      "ja-kana": "エンディング",
+      "en": "Ending",
+      "fr": "Générique de fin",
+      "it": "Titoli di coda",
+      "de": "Abspann",
+      "es": "Final"
+    },
+    "optional_unused": false,
+    "original_ja": "エンディング",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0044",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_ENDING_02_A",
+    "source_id": "BGM_SYS_ENDING_02_A",
+    "track_no": 62,
+    "titles": {
+      "ja": "エピローグ イントロ",
+      "ja-kana": "エピローグ イントロ",
+      "en": "Epilogue (Intro)",
+      "fr": "Épilogue (intro)",
+      "it": "Epilogo (intro)",
+      "de": "Epilog – Intro",
+      "es": "Epílogo (introducción)"
+    },
+    "optional_unused": false,
+    "original_ja": "エピローグ イントロ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0045",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_SYS_ENDING_02_B",
+    "source_id": "BGM_SYS_ENDING_02_B",
+    "track_no": 63,
+    "titles": {
+      "ja": "エピローグ",
+      "ja-kana": "エピローグ",
+      "en": "Epilogue",
+      "fr": "Épilogue",
+      "it": "Epilogo",
+      "de": "Epilog",
+      "es": "Epílogo"
+    },
+    "optional_unused": false,
+    "original_ja": "エピローグ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0045",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_GENERAL_02",
+    "source_id": "BGM_DUN_GENERAL_02",
+    "track_no": 64,
+    "titles": {
+      "ja": "未知の探検",
+      "ja-kana": "みちのたんけん",
+      "en": "Exploring the Unknown",
+      "fr": "Exploration de l'inconnu",
+      "it": "Esplorazione dell'ignoto",
+      "de": "Erkundung des Unbekannten",
+      "es": "Exploración de lo desconocido"
+    },
+    "optional_unused": false,
+    "original_ja": "未知の探検",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0021",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_GENERAL_01",
+    "source_id": "BGM_DUN_GENERAL_01",
+    "track_no": 65,
+    "titles": {
+      "ja": "新たなる冒険",
+      "ja-kana": "あらたなるぼうけん",
+      "en": "A New Adventure",
+      "fr": "Une nouvelle aventure",
+      "it": "Una nuova avventura",
+      "de": "Ein neues Abenteuer",
+      "es": "Una nueva aventura"
+    },
+    "optional_unused": false,
+    "original_ja": "新たなる冒険",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0013",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_DUN_MAGNA",
+    "source_id": "BGM_DUN_MAGNA",
+    "track_no": 66,
+    "titles": {
+      "ja": "マグナゲートメドレー",
+      "ja-kana": "マグナゲートメドレー",
+      "en": "Gates to Infinity Medley",
+      "fr": "Medley des Portes de l'Infini",
+      "it": "Medley de I portali sull'infinito",
+      "de": "Portale-in-die-Unendlichkeit-Medley",
+      "es": "Popurrí de Portales al infinito"
+    },
+    "optional_unused": false,
+    "original_ja": "マグナゲートメドレー",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "OK"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_EVE_CALMLY_02",
+    "source_id": "BGM_EVE_CALMLY_02",
+    "track_no": 67,
+    "titles": {
+      "ja": "穏やかなひと時",
+      "ja-kana": "おだやかなひととき",
+      "en": "A Peaceful Moment",
+      "fr": "Un instant de sérénité",
+      "it": "Un momento di tranquillità",
+      "de": "Ein ruhiger Augenblick",
+      "es": "Un momento de calma"
+    },
+    "optional_unused": false,
+    "original_ja": "穏やかなひととき",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_CALMLY_03",
+    "source_id": "BGM_CAMP_CALMLY_03",
+    "track_no": 68,
+    "titles": {
+      "ja": "友達エリア 草原",
+      "ja-kana": "ともだちエリア そうげん",
+      "en": "Friend Area - Grassland",
+      "fr": "Camp de secourisme - Prairie",
+      "it": "Campo Base – Prateria",
+      "de": "Retterteam-Camp – Grasland",
+      "es": "Campamentos: praderas"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア そうげん",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0107",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MYSTIC_01",
+    "source_id": "BGM_CAMP_MYSTIC_01",
+    "track_no": 69,
+    "titles": {
+      "ja": "友達エリア 洞窟",
+      "ja-kana": "ともだちエリア どうくつ",
+      "en": "Friend Area - Cave",
+      "fr": "Camp de secourisme - Grotte",
+      "it": "Campo Base – Grotte",
+      "de": "Retterteam-Camp – Höhle",
+      "es": "Campamentos: cuevas"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア どうくつ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0003",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_CALMLY_02",
+    "source_id": "BGM_CAMP_CALMLY_02",
+    "track_no": 70,
+    "titles": {
+      "ja": "友達エリア 池",
+      "ja-kana": "ともだちエリア いけ",
+      "en": "Friend Area - Pond",
+      "fr": "Camp de secourisme - Mare",
+      "it": "Campo Base – Stagni",
+      "de": "Retterteam-Camp – Teich",
+      "es": "Campamentos: estanques"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア いけ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0016",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MYSTIC_03",
+    "source_id": "BGM_CAMP_MYSTIC_03",
+    "track_no": 71,
+    "titles": {
+      "ja": "友達エリア 砂漠",
+      "ja-kana": "ともだちエリア さばく",
+      "en": "Friend Area - Desert",
+      "fr": "Camp de secourisme - Désert",
+      "it": "Campo Base – Deserto",
+      "de": "Retterteam-Camp – Wüste",
+      "es": "Campamentos: desiertos"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア さばく",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0116",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MYSTIC_04",
+    "source_id": "BGM_CAMP_MYSTIC_04",
+    "track_no": 72,
+    "titles": {
+      "ja": "友達エリア 森",
+      "ja-kana": "ともだちエリア もり",
+      "en": "Friend Area - Forest",
+      "fr": "Camp de secourisme - Forêt",
+      "it": "Campo Base – Foresta",
+      "de": "Retterteam-Camp – Wald",
+      "es": "Campamentos: bosques"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア もり",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0121",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MYSTIC_02",
+    "source_id": "BGM_CAMP_MYSTIC_02",
+    "track_no": 73,
+    "titles": {
+      "ja": "友達エリア 海",
+      "ja-kana": "ともだちエリア うみ",
+      "en": "Friend Area - Sea",
+      "fr": "Camp de secourisme - Mer",
+      "it": "Campo Base – Mare",
+      "de": "Retterteam-Camp – Meer",
+      "es": "Campamentos: mares"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア うみ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0106",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_CALMLY_01",
+    "source_id": "BGM_CAMP_CALMLY_01",
+    "track_no": 74,
+    "titles": {
+      "ja": "友達エリア 山",
+      "ja-kana": "ともだちエリア やま",
+      "en": "Friend Area - Mountain",
+      "fr": "Camp de secourisme - Montagne",
+      "it": "Campo Base – Montagna",
+      "de": "Retterteam-Camp – Berg",
+      "es": "Campamentos: montañas"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア やま",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0105",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_DARK_01",
+    "source_id": "BGM_CAMP_DARK_01",
+    "track_no": 75,
+    "titles": {
+      "ja": "友達エリア 沼",
+      "ja-kana": "ともだちエリア ぬま",
+      "en": "Friend Area - Swamp",
+      "fr": "Camp de secourisme - Marais",
+      "it": "Campo Base – Palude",
+      "de": "Retterteam-Camp – Sumpf",
+      "es": "Campamentos: pantanos"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア ぬま",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0002",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MYSTIC_06",
+    "source_id": "BGM_CAMP_MYSTIC_06",
+    "track_no": 76,
+    "titles": {
+      "ja": "友達エリア 廃墟",
+      "ja-kana": "ともだちエリア はいきょ",
+      "en": "Friend Area - Ruins",
+      "fr": "Camp de secourisme - Ruines",
+      "it": "Campo Base – Rovine",
+      "de": "Retterteam-Camp – Ruinen",
+      "es": "Campamentos: ruinas"
+    },
+    "optional_unused": false,
+    "original_ja": "ともだちエリア はいきょ",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": "0112",
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_NIJI_01",
+    "source_id": "BGM_CAMP_NIJI_01",
+    "track_no": 77,
+    "titles": {
+      "ja": "虹の頂",
+      "ja-kana": "にじのいただき",
+      "en": "Rainbow Peak",
+      "fr": "Cime Arc-en-Ciel",
+      "it": "Picco Arcobaleno",
+      "de": "Regenbogengipfel",
+      "es": "Pico Arcoíris"
+    },
+    "optional_unused": false,
+    "original_ja": "虹の頂",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_NAZO_01",
+    "source_id": "BGM_CAMP_NAZO_01",
+    "track_no": 78,
+    "titles": {
+      "ja": "謎の洞窟",
+      "ja-kana": "なぞのどうくつ",
+      "en": "Cryptic Cave",
+      "fr": "Grotte Mystère",
+      "it": "Grotta Mistero",
+      "de": "Geheimhöhle",
+      "es": "Cueva Enigmática"
+    },
+    "optional_unused": false,
+    "original_ja": "謎の洞窟",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_MINAMI_01",
+    "source_id": "BGM_CAMP_MINAMI_01",
+    "track_no": 79,
+    "titles": {
+      "ja": "南の孤島",
+      "ja-kana": "みなみのことう",
+      "en": "Southern Island",
+      "fr": "Île Méridionale",
+      "it": "Isola Sud",
+      "de": "Südinsel",
+      "es": "Isla Sureña"
+    },
+    "optional_unused": false,
+    "original_ja": "南の孤島",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_SAIGO_01",
+    "source_id": "BGM_CAMP_SAIGO_01",
+    "track_no": 80,
+    "titles": {
+      "ja": "最後の島",
+      "ja-kana": "さいごのしま",
+      "en": "Final Island",
+      "fr": "Île de la Fin",
+      "it": "Isola Estrema",
+      "de": "Finalinsel",
+      "es": "Isla Final"
+    },
+    "optional_unused": false,
+    "original_ja": "最後の島",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_DENSETSU_01",
+    "source_id": "BGM_CAMP_DENSETSU_01",
+    "track_no": 81,
+    "titles": {
+      "ja": "伝説の孤島",
+      "ja-kana": "でんせつのことう",
+      "en": "Legendary Island",
+      "fr": "Île Légendaire",
+      "it": "Isola Leggendaria",
+      "de": "Legendäre Insel",
+      "es": "Isla Legendaria"
+    },
+    "optional_unused": false,
+    "original_ja": "伝説の孤島",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_KAIRYU_01",
+    "source_id": "BGM_CAMP_KAIRYU_01",
+    "track_no": 82,
+    "titles": {
+      "ja": "深層海流",
+      "ja-kana": "しんそうかいりゅう",
+      "en": "Deepsea Current",
+      "fr": "Courants Marins",
+      "it": "Fondale Marino",
+      "de": "Tiefseestrom",
+      "es": "Lecho Marino"
+    },
+    "optional_unused": false,
+    "original_ja": "深層海流",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_IYASHI_01",
+    "source_id": "BGM_CAMP_IYASHI_01",
+    "track_no": 83,
+    "titles": {
+      "ja": "癒しの森",
+      "ja-kana": "いやしのもり",
+      "en": "Healing Forest",
+      "fr": "Forêt Apaisement",
+      "it": "Foresta Curativa",
+      "de": "Heilwald",
+      "es": "Bosque Sanador"
+    },
+    "optional_unused": false,
+    "original_ja": "癒しの森",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_KAITEI_01",
+    "source_id": "BGM_CAMP_KAITEI_01",
+    "track_no": 84,
+    "titles": {
+      "ja": "海底洞窟",
+      "ja-kana": "かいていどうくつ",
+      "en": "Seafloor Cave",
+      "fr": "Grotte Océan",
+      "it": "Grotta Abissi",
+      "de": "Meeresgrundhöhle",
+      "es": "Cueva Submarina"
+    },
+    "optional_unused": false,
+    "original_ja": "海底洞窟",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_DAICHI_01",
+    "source_id": "BGM_CAMP_DAICHI_01",
+    "track_no": 85,
+    "titles": {
+      "ja": "大地の底",
+      "ja-kana": "だいちのそこ",
+      "en": "Volcanic Pit",
+      "fr": "Puits du Volcan",
+      "it": "Fossa Vulcanica",
+      "de": "Vulkantiefe",
+      "es": "Cámara Magmática"
+    },
+    "optional_unused": false,
+    "original_ja": "大地の底",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_ITADAKI_01",
+    "source_id": "BGM_CAMP_ITADAKI_01",
+    "track_no": 86,
+    "titles": {
+      "ja": "裂空の頂",
+      "ja-kana": "れっくうのいただき",
+      "en": "Stratos Lookout",
+      "fr": "Mer de Nuages",
+      "it": "Vetta Oltrenuvole",
+      "de": "Stratosphären-Ausblick",
+      "es": "Mirador Estratos"
+    },
+    "optional_unused": false,
+    "original_ja": "裂空の頂",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  },
+  {
+    "game": "DX",
+    "id": "BGM_CAMP_TOZASARETA_01",
+    "source_id": "BGM_CAMP_TOZASARETA_01",
+    "track_no": 87,
+    "titles": {
+      "ja": "閉ざされた島",
+      "ja-kana": "とざされたしま",
+      "en": "Enclosed Island",
+      "fr": "Île Enclavée",
+      "it": "Isola Delimitata",
+      "de": "Enklaveninsel",
+      "es": "Isla Recluida"
+    },
+    "optional_unused": false,
+    "original_ja": "閉ざされた島",
+    "authority": {
+      "ja": "user_confirmed_orthography_variant",
+      "ja-kana": "kana_transcription",
+      "en": "estimated",
+      "fr": "estimated",
+      "it": "estimated",
+      "de": "estimated",
+      "es": "estimated"
+    },
+    "reference_blue_id": null,
+    "review_status": "変更"
+  }
+]
